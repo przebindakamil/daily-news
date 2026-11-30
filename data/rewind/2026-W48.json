@@ -1,0 +1,108 @@
+{
+  "week": "2026-W48",
+  "start": "2026-11-23",
+  "end": "2026-11-29",
+  "complete": false,
+  "missing_days": [
+    "2026-11-23",
+    "2026-11-24"
+  ],
+  "stories": [
+    {
+      "date": "2026-11-29",
+      "title": "Rozmowa Donalda Trumpa z Karolem Nawrockim o bezpieczeństwie Polski",
+      "summary": "Prezydent USA Donald Trump odbył rozmowę z Karolem Nawrockim. Zapewnił w niej, że Polska jest bezpieczna i potwierdził zobowiązania wynikające z artykułu 5.",
+      "category": "Polska",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUGZjVzVBMzNUMnBWbUVlQTBGYzhhNTM3ZGFKWXNwOFpxOUlzQTNHXy1adW1GYUVmMnI5dUg2Q2xwWUJzUlRRdjZ6eVdmMlI5LXFSY2FHNWc1NXRsWVpwSlpFeHFrZjNyM1JXUnlNRGZ0WnZmQzlma19uY3BRajRGWHk2OExHVGVlR2xoRmVJY25iTkRxeUVvbjhqVTgtYnpxajZCNERERU90VlhhN1ZMcVZjVkE4bG1X?oc=5",
+      "story_id": "s-8d6ba36812375015"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "Wzrost rachunków za energię w Wielkiej Brytanii o 26% od stycznia",
+      "summary": "Rachunki za energię dla milionów gospodarstw domowych w Anglii, Szkocji i Walii wzrosną od stycznia o 26% z powodu skoku cen gazu wywołanego wojną w Iranie. Regulator Ofgem szacuje, że typowy roczny rachunek wzrośnie z 1,723 do 2,166 funtów.",
+      "category": "Finanse i inwestowanie",
+      "url": "https://www.bbc.co.uk/news/articles/cm20qnq33e90o?at_medium=RSS&at_campaign=rss",
+      "story_id": "s-be84064be9ab06c2"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "Propozycja nowych cł administracji USA obejmujących 14 partnerów handlowych",
+      "summary": "Administracja USA zaproponowała wprowadzenie nowych cł na 14 partnerów handlowych, w tym Chiny oraz Unię Europejską, które miałyby zacząć obowiązywać na początku przyszłego roku. Propozycja obejmuje dodatkowy 20-procentowy podatek na chińskie importy, co podniosłoby łączną stawkę do około 40%.",
+      "category": "Finanse i inwestowanie",
+      "url": "https://www.theguardian.com/us-news/2026/nov/25/trump-new-china-tariffs-europe",
+      "story_id": "s-661041e35059a764"
+    },
+    {
+      "date": "2026-11-26",
+      "title": "Wspólne oświadczenie prezydenta USA i szefa NATO w sprawie działań Rosji",
+      "summary": "Prezydent Stanów Zjednoczonych oraz sekretarz generalny NATO wydali wspólne oświadczenie odnoszące się do niepokojących działań Rosji na terytorium Sojuszu. Komunikat jest reakcją na zagrożenia dla bezpieczeństwa państw członkowskich.",
+      "category": "Świat i geopolityka",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWTVNRE0tMVZCQ3Q4a3N4bklmYmN4RnBqLTY3a3dfNDVUakJKUWNNa203aDBlZ01UTTFlR0p2clBDb2hHNFdJc2FaV3o0QmJ6U1V3NFUxMk5FQllldWFnQ3RsS0VKY0JKVjFjNzJ2YlZjZFVKb1JuSVV4WV9TQjJ5b1dSOXl1TXRMc1FleDVsbUpGbW9rWlF0VFA1dElnaWhzaDN4WTdwczNUa1hGYW1oUHJHdw?oc=5",
+      "story_id": "s-ee48b8f268f9087a"
+    },
+    {
+      "date": "2026-11-26",
+      "title": "Nowy krater po teście obrony planetarnej Ziemi",
+      "summary": "Opublikowano obrazy z testu obrony przed asteroidami, które ukazują nowo powstały krater uderzeniowy. Naukowcy porównują skalę zjawiska do efektów znanych z filmów katastroficznych.",
+      "category": "Kosmos",
+      "url": "https://www.bbc.co.uk/news/videos/cmjwjnxp2jgno?at_medium=RSS&at_campaign=rss",
+      "story_id": "s-326fd46d36b37066"
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Matematycy mierzą się z wyzwaniami po lawinie rozwiązań dostarczonych przez sztuczną inteligencję",
+      "summary": "Podczas spotkania w Royal Society matematycy dyskutowali o wpływie sztucznej inteligencji na ich dziedzinę. Pojawiły się obawy po tym, jak OpenAI opublikowało setki prac z rozwiązaniami wieloletnich problemów.",
+      "category": "Nauka",
+      "url": "https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions",
+      "story_id": "s-84cb446a50d57f54"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "Ukraina informuje o uderzeniu w rosyjskie lotnisko Savasleyka i zniszczeniu samolotów",
+      "summary": "Ukraiński Sztab Generalny podał, że w wyniku ataku na lotnisko Savasleyka w Rosji uszkodzono pięć samolotów wojskowych. Ponadto Kijów przeprowadził nocne uderzenia na rafinerie w obwodzie samarskim.",
+      "category": "Świat i geopolityka",
+      "url": "https://www.bbc.co.uk/news/articles/ck9q8xp5r5pgo?at_medium=RSS&at_campaign=rss",
+      "story_id": "s-53943ee718390c2c"
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Ostrzeżenia IMGW przed silnymi mrozami w Polsce",
+      "summary": "Instytut Meteorologii i Gospodarki Wodnej wydał ostrzeżenia przed silnym mrozem. Temperatury mogą spadają nawet do -17 stopni Celsjusza.",
+      "category": "Polska",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTUZWdDYwNzBuemp2cGxOQXlINkl1ZlhaSEpoSDh2cFhaTVdiVllDX210VzlVLWRjenV6eWxYZWx5cjZIbENPZloyLWprMmtyOTB5WHN5RlRzWF9EQjZZNy1VSlptc1llVUxhUTI2eDh3dU1ySkl6dXZLdFVQcTdWVDJTUTRGaTV6ZmlNQk13a2k1N1pI?oc=5",
+      "story_id": "s-d1a451d1a3865c09"
+    },
+    {
+      "date": "2026-11-26",
+      "title": "Nvidia wstrzymuje dostawy serwerów z chipami AI do Azji Południowo-Wschodniej",
+      "summary": "Nvidia poleciła partnerom produkcyjnym wstrzymanie dostaw serwerów do Malezji, Singapuru, Tajlandii i Indonezji. Działanie to ma związek z zaostrzaniem przez USA przepisów mających uniemożliwić chińskim firmom dostęp do zaawansowanych chipów.",
+      "category": "AI i technologia",
+      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+      "story_id": "s-33b3d08d99aeb285"
+    },
+    {
+      "date": "2026-11-27",
+      "title": "Narodziny pingwina z zagrożonego gatunku dzięki metody in vitro",
+      "summary": "Po raz pierwszy na świecie udało się doprowadzić do narodzin pingwina z zagrożonego gatunku przy użyciu metody in vitro. To przełomowe osiągnięcie w dziedzinie zoologii i ochrony przyrody.",
+      "category": "Nauka",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONlhwd2UzakVYNGNDb24zRHdlNjdLaDJQSlBHSXVNM2JNelFfMGdpYXhUVXY2ZzR1ZkpDNlo0MjRpUGlJdjVKZFJoVGhCMnY1TV9HbjJSNWszaVFlckJRODQ4VWFwZWhZOWtINUMxcXZxTFRzbWlEYTM2Mm8wX0NQVkJrWEdmLV8tdE1JdDNaSkVnTVoyaFRkcmtSaDlYdjNKeTdjZ04wQ1prVHNGeEcxUWZGaHNXR0wzS2c?oc=5",
+      "story_id": "s-c76d3e8e235c8856"
+    }
+  ],
+  "trends": [
+    {
+      "category": "Świat i geopolityka",
+      "count": 21
+    },
+    {
+      "category": "Finanse i inwestowanie",
+      "count": 15
+    },
+    {
+      "category": "Kosmos",
+      "count": 13
+    }
+  ],
+  "watch_next": [],
+  "source": "public_archive"
+}
