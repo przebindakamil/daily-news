@@ -1,0 +1,112 @@
+{
+  "week": "2026-W49",
+  "start": "2026-11-30",
+  "end": "2026-12-06",
+  "complete": false,
+  "missing_days": [
+    "2026-11-30"
+  ],
+  "stories": [
+    {
+      "date": "2026-12-02",
+      "title": "Stała baza USA w Polsce. Doniesienia Bloomberga o kosztach i czasie budowy",
+      "summary": "Agencja Bloomberg przedstawiła szacunki dotyczące potencjalnych kosztów oraz czasu budowy stałej bazy wojskowej USA w Polsce. Informacje te rzucają nowe światło na strategiczne planowanie obronne.",
+      "category": "Polska",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOazAwS2JQbXZIb0dXREJqS1hqUEdaVmlPRkhaeWZoSkREV25KdWoya1I5Nk5KUjg5Y3V6WndHYmxlQ2FBamtQVk5GbXlmWUVvYXBVODFNTXJqNFk4Z3FuZjBjeGtrNHJyUEp4UGRjN2VhbzdmLTJpQmpSbm5sbUU3ZFFYWl9Kb2V5VHNPa3hKS1FsdTNkOXp2aDlhcjV0eTVsT1ZjbDVJd2NfamdFZlpQOHBB?oc=5",
+      "story_id": "s-b553e0ab5a478559"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Pacjenci w Anglii z dostępem do testu AI przewidującego zawał serca z dziesięcioletnim wyprzedzeniem",
+      "summary": "Brytyjski National Institute for Health and Care Excellence zalecił stosowanie narzędzia AI o nazwie CaRi-Heart. Technologia ta wykrywa ukryte oznaki stanów zapalnych w tętnicach wieńcowych i może zapobiec tysiącom zgonów.",
+      "category": "Zdrowie",
+      "url": "https://www.theguardian.com/society/2026/dec/02/nhs-patients-england-ai-test-predict-heart-attack-risk",
+      "story_id": "s-0f7fc811354ceb33"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Jensen Huang przesłuchany w Senacie USA w sprawie przemytu chipów AI",
+      "summary": "Szef Nvidia, Jensen Huang, przyznał przed amerykańskim Senatem, że chipy sztucznej inteligencji firmy były przemycane do Chin przez klientów. Podczas burzliwych obrad pytano go także o relacje z kobietą podejrzewaną o powiązania z chińskim wywiadem.",
+      "category": "Biznes i startupy",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "story_id": "s-3b64c0c2fab96c2d"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Wiodące firmy technologiczne wzywają do pilnej modernizacji zabezpieczeń kryptograficznych",
+      "summary": "Giganci technologiczni, w tym OpenAI, Microsoft i Google, apelują o szybsze wdrożenie silniejszych standardów szyfrowania. To reakcja na ostrzeżenie NSA o potencjalnych zagrożeniach dla systemów bezpieczeństwa odkrytych przez sztuczną inteligencję.",
+      "category": "AI i technologia",
+      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+      "story_id": "s-903bee9e7dc96848"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Fizycy po raz pierwszy zaobserwowali odbicie w czasie światła optycznego",
+      "summary": "Naukowcy po raz pierwszy w warunkach laboratoryjnych zaobserwowali zjawisko tzw. odbicia w czasie dla światła optycznego. To przełomowe doświadczenie w dziedzinie fizyki otwiera nowe możliwości w manipulowaniu falami świetlnymi.",
+      "category": "Nauka",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZUFZoaTliNVQzM3NpUjY0VU1adEFPRFh3cjhpZ0Nwd2RrY2lwZnFab3E0ZWx6M2xoRzFlRk9VVUEtbHJGdGd6NzFhajZUdHRiZWtmNkUtQWx4dXFGVzNjT0VZakZkRGVk?oc=5",
+      "story_id": "s-75e08d52f5f5bec7"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "NASA tworzy model bazowy BridgeRNA wspierający badania medyczne w kosmosie i na Ziemi",
+      "summary": "Naukowcy z NASA stworzyli otwartoźródłowy model uczenia maszynowego BridgeRNA, który ma wspierać badania nad zdrowiem astronautów oraz pacjentów na Ziemi. Narzędzie jest już publicznie dostępne na platformie Hugging Face oraz GitHub.",
+      "category": "Kosmos",
+      "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+      "story_id": "s-a78d2b622948e419"
+    },
+    {
+      "date": "2026-12-05",
+      "title": "OpenAI i Anthropic wykryły luki w matematycznych podstawach kryptografii internetowej",
+      "summary": "Firmy OpenAI i Anthropic ogłosiły, że niezależnie od siebie odkryły fundamentalne słabości w matematycznych podstawach współczesnych systemów kryptograficznych. Odkrycia te nie stanowią natychmiastowego zagrożenia dla opinii publicznej, ale skłoniły obie firmy do przyspieszenia migracji na standardy postkwantowe.",
+      "category": "AI i technologia",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "story_id": "s-01a3a9cc1b56e18a"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Chiny przedłużają bezwizowy wjazd dla 49 państw, w tym Polski, do końca 2028 roku",
+      "summary": "Władze w Chinach zdecydowały o przedłużeniu ruchu bezwizowego dla obywateli 49 państw, w tym Polski. Ułatwienia w podróżowaniu będą obowiązywać do końca 2028 roku.",
+      "category": "Polska",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOck9qb0J1WGRwUnBId3JrYk9rSW5HM2NqMjNKUTA3R0dpaEs3MXRpanFWM08yeVU2UHpZRy1tN3BwQTdqMzRFMWI5RW1raFRqeDdFaW1kMGVaZG5RamxtdW1MMFRWWFlVajgxRDFaZW5SQ3ZWNGJLN240UWFJU1pBYUhtWE5HM1NacDZRbmRna1hmYkVXVGhVQnhwYUVoZFFlS3hnQWtEQWRMbXlmMjZ3?oc=5",
+      "story_id": "s-aa3d080288614887"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Ford kończy produkcję samochodów w Niemczech po ponad stu latach",
+      "summary": "Amerykański koncern motoryzacyjny Ford ogłosił plany zakończenia produkcji aut w swojej głównej fabryce w Kolonii do czerwca 2028 roku. Decyzja ta, dotykająca 2,3 tysiąca pracowników, wynika z braku możliwości osiągnięcia rentowności zakładu w obliczu wysokich kosztów oraz silnej konkurencji.",
+      "category": "Biznes i startupy",
+      "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
+      "story_id": "s-92723c88feeec333"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Przesłuchanie Jensena Huanga przed Senatem USA",
+      "summary": "Szef Nvidias Jensen Huang stanął przed Komisją Bankową Senatu USA, gdzie odpowiadał na pytania dotyczące bezpieczeństwa narodowego, przemytu chipów oraz kontrowersji wokół jego życia prywatnego. Kongresmeni badali jego relacje z osobami powiązanymi z Chinami oraz decyzje zarządcze firmy.",
+      "category": "Biznes i startupy",
+      "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
+      "story_id": "s-175295f7a27d7089"
+    }
+  ],
+  "trends": [
+    {
+      "category": "Świat i geopolityka",
+      "count": 24
+    },
+    {
+      "category": "AI i technologia",
+      "count": 23
+    },
+    {
+      "category": "Polska",
+      "count": 17
+    }
+  ],
+  "watch_next": [
+    {
+      "title": "Problem nadwagi i otyłości wśród młodych pracowników",
+      "story_id": "s-62544c1efccb56bf"
+    }
+  ],
+  "source": "public_archive"
+}
