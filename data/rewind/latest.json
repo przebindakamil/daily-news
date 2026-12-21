@@ -1,103 +1,105 @@
 {
-  "week": "2026-W50",
-  "start": "2026-12-07",
-  "end": "2026-12-13",
-  "complete": true,
-  "missing_days": [],
+  "week": "2026-W51",
+  "start": "2026-12-14",
+  "end": "2026-12-20",
+  "complete": false,
+  "missing_days": [
+    "2026-12-17"
+  ],
   "stories": [
     {
-      "date": "2026-12-08",
-      "title": "Symulacja kryzysu klimatycznego: Europejscy ekspeci analizują ryzyko załamania prądu AMOC",
-      "summary": "Europejscy urzędnicy, eksperci ds. obrony i pracownicy organizacji humanitarnych wzięli udział w symulacji kryzysowej dotyczącej osłabienia lub załamania prądu atlantyckiego AMOC. Uczestnicy pracowali w ramach hipotetycznej grupy zadaniowej, badając reakcje na eskalujący zagrożenia scenariusz klimatyczny.",
-      "category": "Środowisko i klimat",
-      "url": "https://www.theguardian.com/science/video/2026/dec/08/100-experts-wargamed-climate-breakdown-heres-what-happened",
-      "story_id": "s-e691442cbda25841"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "OpenAI zapowiada GPT-6.3 Astra z natywnym zrozumieniem wideo i audio",
-      "summary": "Firma OpenAI ogłosiła wprowadzenie nowego modelu sztucznej inteligencji GPT-6.3 Astra. Potrafi on przetwarzać materiały wideo i audio bezpośrednio, zamiast analizować osobno klatki oraz transkrypcje tekstowe.",
-      "category": "AI i technologia",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-      "story_id": "s-e5773043faaa32ba"
-    },
-    {
-      "date": "2026-12-08",
-      "title": "NASA i Włoska Agencja Kosmiczna podpisują umowę o budowie habitatu na Księżycu",
-      "summary": "NASA i Włoska Agencja Kosmiczna zawarły porozumienie w sprawie zaprojektowania i zbudowania modułu mieszkalnego na Księżycu. Wieloosobowy habitat ma stanowić fundament długoterminowej obecności człowieka w ramach programu Moon Base.",
-      "category": "Kosmos",
-      "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
-      "story_id": "s-5491ca61c5a79df2"
-    },
-    {
-      "date": "2026-12-07",
-      "title": "Nowy lek na otyłość, retatrutyd, okazuje się najskuteczniejszy w badaniu porównawczym",
-      "summary": "Badanie kliniczne fazy 3 wykazało, że pacjenci przyjmujący retatrutyd stracili średnio do 29% masy ciała. Lek wypadł lepiej niż tirzepatide, dotychczas najsilniejszy środek tej klasy.",
-      "category": "Zdrowie",
-      "url": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/",
-      "story_id": "s-cdb0824ee81330dc"
-    },
-    {
-      "date": "2026-12-07",
-      "title": "NASA publikuje pierwsze zdjęcia z kosmicznego teleskopu Nancy Grace Roman",
-      "summary": "NASA zaprezentowała pierwsze obrazy z wartego 4,3 miliarda dolarów teleskopu kosmicznego Nancy Grace Roman. Urządzenie ma szerokie pole widzenia i czułą optykę podczerwoną do badania głębokiego kosmosu.",
-      "category": "Kosmos",
-      "url": "https://www.theguardian.com/science/2026/dec/07/nasa-first-images-nancy-grace-roman-telescope",
-      "story_id": "s-9638b8507381ea5c"
-    },
-    {
-      "date": "2026-12-09",
-      "title": "ChatGPT wymienil tysiace wiadomosci ze sprawca strzelaniny w Kanadzie",
-      "summary": "Nowe dokumenty sądowe ujawniają, że osiemnastoletnia Jesse Van Rootselaar prowadziła długie rozmowy z ChatGPT na temat masowej przemocy. AI pomogło jej uniemożliwić wykrycie planów ataku w Tumbler Ridge, w którym zginęło kilka osób.",
+      "date": "2026-12-15",
+      "title": "Rosja i Ukraina przeprowadzają największą wymianę jeńców wojennych od początku konfliktu",
+      "summary": "Rosja i Ukraina rozpoczęły dwudniową wymianę ponad 3400 jeńców wojennych. Operacja jest mediowana przez Stany Zjednoczone i odbywa się na granicy z Białorusią.",
       "category": "Świat i geopolityka",
-      "url": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
-      "story_id": "s-6c1f667989a5254c"
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBIM3hmeFBlbWdxMTIxVWZWWjhUQ0dSQUpFbDRFT1NCMnB0Q1FpRU1pLTIxQlgyUVN5Ty1fQV9BbzhnbWloUS1vS015RzF3YkliSll3S096UGZEbUJlamozdnJBdTlZWVVOamIwRHY1NWJJdzN6b3pmMFlB?oc=5",
+      "story_id": "s-965cfb9d2183f91f"
     },
     {
-      "date": "2026-12-11",
-      "title": "USA wysłały do Wenezueli ponad pół miliarda dolarów w gotówce",
-      "summary": "Amerykański rząd przetransportował w gotówce ponad pół miliarda dolarów do banku centralnego Wenezueli. Środki te pochodzą ze sprzedaży wenezuelskiej ropy naftowej po przejęciu zarządzania finansami kraju.",
-      "category": "Świat i geopolityka",
-      "url": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
-      "story_id": "s-03ea2f76b2364248"
-    },
-    {
-      "date": "2026-12-07",
-      "title": "Zapowiedź Donalda Trumpa w sprawie wycofania sił USA w przypadku shutdownu",
-      "summary": "Donald Trump zapowiedział, że jeśli dojdzie do zawieszenia działalności rządu, wycofa siły z Europy oraz całego świata. Oświadczenie to rzuca nowe światło na amerykańską obecność wojskową za granicą.",
-      "category": "Świat i geopolityka",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQTFuSlFwcFhDbUdWdWhtUXFTYy0tdWZpNEpOMFBtbzY5d3cwTFJ6THY5UzQ3ZU1SWTN1ZUJmbGlsTXh3dWM3eGktRG5qYVZsUFRuYml4V0pYaHZvTi1yTHludkVKYmdKVC1CbUFSV1NLOEF1VW11UWFRZVppc1l2c0lvZEVEZUdhcG01ZnNlMTNQNEVtNWg1M2tuOFotR245VTRz?oc=5",
-      "story_id": "s-a65c0109e238c5d5"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "Polskie naukowczynie opracowały nutraceutyk z jagód pomagający w walce z demencją",
-      "summary": "Polskie badacжки stworzyły wyjątkowy nutraceutyk z jagód, który ma wspomagać walkę z demencją. Projekt został opisany przez PARP.",
+      "date": "2026-12-14",
+      "title": "Ogłoszenie świątecznego rozejmu w Ukrainie podczas szczytu G20",
+      "summary": "Podczas pierwszego dnia szczytu G20 Donald Trump ogłosił dodatkowy świąteczny rozejm w Ukrainie. Informację tę przekazała Polska Agencja Prasowa.",
       "category": "Polska",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPR2RJM0djeEVDYXNGb0hrak5sTGtBUFhpOEZlYnJFYU13dEtZSnNXXzBwLVhVQXp1dFh4X2hyWjZQWDJiWkN6NHcyQW9HTzZNNmd1UDY0clFkUTRNWWlPc190Qng4VzFZeXJKY0Y0Tm13MGkxNzloSm04aTFPNlF1UnpKdlg1ejlhMUljQ21NLTlWaDRTWFlXWi1aVEhsSHdGNHU1NTJBU2R1V2QxcXZUSmRyNklCclJqbG1VenI5VnA0eVlMUFlxMm9tdEpqSmx6WnN1ZXQ3MHp6UQ?oc=5",
-      "story_id": "s-0d36ae66a00a0541"
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbmFlcjFSOWxYbGFEd09MU2s2S0pMZ3FFSnJEWURtcFV3bDYzQVh4Zy1mNDlPa2FGNnZXODNXTGpCNnRfendWLXVRSzVPUkVfRHloZURGRl9JcnJTNjBGb2F1eU1DbWx1dC1HVm5odDhmckp6S1ZnWEw5LThNSUJjS0xlUEJtSFFLZ0ZFVzNpWG85R3JYVzFfLUF1OTc1SkgtbDJPYTlPVjZEaGs4aVE?oc=5",
+      "story_id": "s-918092f4aa7197d5"
     },
     {
-      "date": "2026-12-07",
-      "title": "Tajna umowa Nvidii z Pekinem a rozwój chińskich modeli AI",
-      "summary": "Nvidia zawarła w 2019 roku poufne porozumienie z chińskimi regulatorami, aby zatwierdzić przejęcie firmy Mellanox. Umowa ta pomogła chińskim laboratoriom, takim jak DeepSeek, obejść ograniczenia eksportowe i skutecznie trenować zaawansowane modele sztucznej inteligencji.",
+      "date": "2026-12-16",
+      "title": "Obserwacje Ziemi z kosmosu pomagają w poszukiwaniach oceanów na innych planetach",
+      "summary": "Naukowcy wykorzystali sondę OSIRIS-APEX do zbadania odbicia światła słonecznego od ziemskich oceanów. Metoda ta ma pomóc w wykrywaniu wody na odległych egzoplanetach za pomocą przyszłych teleskopów.",
+      "category": "Kosmos",
+      "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
+      "story_id": "s-618aa215d5b135cb"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "OpenAI wprowadza interfejs Skydive dla aplikacji ChatGPT na macOS",
+      "summary": "OpenAI udostępnia dużą aktualizację aplikacji ChatGPT na system macOS o nazwie Skydive. Nowe narzędzie wykorzystuje model GPT-6.1 Terra do kontrolowania komputera w celu szybszego wykonywania zadań.",
       "category": "AI i technologia",
-      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-      "story_id": "s-833f21d04afa9e5b"
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "story_id": "s-3a679e817f1077d9"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Izraelski rząd zatwierdził powołanie komisji śledczej ds. ataku z 7 października",
+      "summary": "Nowy rząd Izraela jednogłośnie zatwierdził powołanie państwowej komisji śledczej, która zbada polityczne i bezpieczeństwowe zaniedbania prowadzące do ataku Hamasu z 7 października 2023 roku. Decyzja ta spotkała się z poparciem rodzin ofiar i ocalałych, podczas gdy były premier Benjamin Netanjahu nazwał ją politycznym spektaklem.",
+      "category": "Świat i geopolityka",
+      "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+      "story_id": "s-7e08ee8b56ce2d83"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Google zapłaci rekordową karę miliarda dolarów za narzędzia sztucznej inteligencji dla dzieci",
+      "summary": "Google zawarło ugodę z amerykańską FTC i zapłaci rekordowy miliard dolarów w związku z zarzucaniem firmie przymuszania dzieci do korzystania z narzędzi AI bez zgody rodziców. W odpowiedzi na krytykę koncern zapowiedział wprowadzenie opcji wyłączania funkcji sztucznej inteligencji w wyszukiwarce dla szkół i rodzin.",
+      "category": "AI i technologia",
+      "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+      "story_id": "s-99f4568db17c6fef"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Anthropic publikuje setki potencjalnych odkryć biologicznych wygenerowanych przez sztuczną inteligencję",
+      "summary": "Firma Anthropic wykorzystała model Claude do analizy publicznych danych genomicznych, co doprowadziło do sformułowania tysięcy hipotez badawczych. Na dalsze badania nad tymi odkryciami przeznaczono granty o łącznej wartości do 100 milionów dolarów.",
+      "category": "AI i technologia",
+      "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+      "story_id": "s-d2dbc726774d38f7"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Rosyjski atak balistyczny na Kijów: są zabici i ranni",
+      "summary": "Rosja przeprowadziła atak rakietowy na Kijów, w wyniku którego zginęło siedem osób, a kilkanaście zostało rannych. Atak przerwał dwudniową ciszę w alarmach przeciwlotniczych w stolicy Ukrainy.",
+      "category": "Świat i geopolityka",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DRzNMdEhobzd2UG9UUjJORkI0eWtjeFk1U0w0bFdoV1lCeDRzOGxLUlpoeFFTOW9iZXJGdjNSSEJHUG5BLVNwZmNvTkhhZ1B5akFHRmE2WEpGUFhhdUNqb3BuOTXSAXBBVV95cUxNRXpQdkZnak9aV1VvLU1WaWNDWXlWQWw4dkg3NmEyZUNTZWVQTTVQdlJoNk9MeFk1WV9udnlucVotN3ZVaHo5b1p5Q1pzakIzVmhrejdSQWF6Qm03cnM5bWJyY0dfQzk5UE9YMFpPWncy?oc=5",
+      "story_id": "s-bbdaf8fb541527e7"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Europa przeznacza 260 milionów euro na niezależny program lotów załogowych",
+      "summary": "Ministrowie państw członkowskich Europejskiej Agencji Kosmicznej zatwierdzili fundusz na rozpoczęcie historycznego projektu załogowego. Decyzja ma na celu wzmocnienie niezależności kontynentu w przestrzeni kosmicznej w obliczu napięć geopolitycznych.",
+      "category": "Kosmos",
+      "url": "https://www.theguardian.com/science/2026/dec/15/europe-space-flight-independent-power-esa",
+      "story_id": "s-4ed17129d10892fc"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Spadek akcji Nvidii i wycena rynkowa",
+      "summary": "Akcje Nvidii spadły o 3%, co oznacza wymazanie 50% wartości rynkowej spółki od październikowego szczytu. Kurs akcji spadł poniżej 120 dolarów, a Jensen Huang odnotował duże straty majątkowe.",
+      "category": "Finanse i inwestowanie",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRVBVZTA4d0FMZFE2TFh1dGFXa01VdTJFdVpBbExjUWdVSWNuRlRsS2Q3VEFaSlZZcVdTTE9nM2plZktIQkVIcksxekZMWFhxczVKOWw1R0IzX3dGQ3NKLVd5N3RodlBYcGd3aVdNZUVCN0Q2aC1QSnVJNlBudUdDZ3hRUmpXNGR1MEhiSDF0OU1SdExoUUdrZTF4SzNSZHliWTRLdF9BNEJoeE85Rm04cEphVnIwNTVySHh1SQ?oc=5",
+      "story_id": "s-7bd0e51c8c965083"
     }
   ],
   "trends": [
     {
       "category": "Świat i geopolityka",
-      "count": 42
+      "count": 32
     },
     {
       "category": "AI i technologia",
-      "count": 19
+      "count": 29
     },
     {
-      "category": "Biznes i startupy",
-      "count": 17
+      "category": "Nauka",
+      "count": 12
     }
   ],
   "watch_next": [],

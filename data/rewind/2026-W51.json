@@ -1,0 +1,107 @@
+{
+  "week": "2026-W51",
+  "start": "2026-12-14",
+  "end": "2026-12-20",
+  "complete": false,
+  "missing_days": [
+    "2026-12-17"
+  ],
+  "stories": [
+    {
+      "date": "2026-12-15",
+      "title": "Rosja i Ukraina przeprowadzają największą wymianę jeńców wojennych od początku konfliktu",
+      "summary": "Rosja i Ukraina rozpoczęły dwudniową wymianę ponad 3400 jeńców wojennych. Operacja jest mediowana przez Stany Zjednoczone i odbywa się na granicy z Białorusią.",
+      "category": "Świat i geopolityka",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBIM3hmeFBlbWdxMTIxVWZWWjhUQ0dSQUpFbDRFT1NCMnB0Q1FpRU1pLTIxQlgyUVN5Ty1fQV9BbzhnbWloUS1vS015RzF3YkliSll3S096UGZEbUJlamozdnJBdTlZWVVOamIwRHY1NWJJdzN6b3pmMFlB?oc=5",
+      "story_id": "s-965cfb9d2183f91f"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Ogłoszenie świątecznego rozejmu w Ukrainie podczas szczytu G20",
+      "summary": "Podczas pierwszego dnia szczytu G20 Donald Trump ogłosił dodatkowy świąteczny rozejm w Ukrainie. Informację tę przekazała Polska Agencja Prasowa.",
+      "category": "Polska",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbmFlcjFSOWxYbGFEd09MU2s2S0pMZ3FFSnJEWURtcFV3bDYzQVh4Zy1mNDlPa2FGNnZXODNXTGpCNnRfendWLXVRSzVPUkVfRHloZURGRl9JcnJTNjBGb2F1eU1DbWx1dC1HVm5odDhmckp6S1ZnWEw5LThNSUJjS0xlUEJtSFFLZ0ZFVzNpWG85R3JYVzFfLUF1OTc1SkgtbDJPYTlPVjZEaGs4aVE?oc=5",
+      "story_id": "s-918092f4aa7197d5"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Obserwacje Ziemi z kosmosu pomagają w poszukiwaniach oceanów na innych planetach",
+      "summary": "Naukowcy wykorzystali sondę OSIRIS-APEX do zbadania odbicia światła słonecznego od ziemskich oceanów. Metoda ta ma pomóc w wykrywaniu wody na odległych egzoplanetach za pomocą przyszłych teleskopów.",
+      "category": "Kosmos",
+      "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
+      "story_id": "s-618aa215d5b135cb"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "OpenAI wprowadza interfejs Skydive dla aplikacji ChatGPT na macOS",
+      "summary": "OpenAI udostępnia dużą aktualizację aplikacji ChatGPT na system macOS o nazwie Skydive. Nowe narzędzie wykorzystuje model GPT-6.1 Terra do kontrolowania komputera w celu szybszego wykonywania zadań.",
+      "category": "AI i technologia",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "story_id": "s-3a679e817f1077d9"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Izraelski rząd zatwierdził powołanie komisji śledczej ds. ataku z 7 października",
+      "summary": "Nowy rząd Izraela jednogłośnie zatwierdził powołanie państwowej komisji śledczej, która zbada polityczne i bezpieczeństwowe zaniedbania prowadzące do ataku Hamasu z 7 października 2023 roku. Decyzja ta spotkała się z poparciem rodzin ofiar i ocalałych, podczas gdy były premier Benjamin Netanjahu nazwał ją politycznym spektaklem.",
+      "category": "Świat i geopolityka",
+      "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+      "story_id": "s-7e08ee8b56ce2d83"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Google zapłaci rekordową karę miliarda dolarów za narzędzia sztucznej inteligencji dla dzieci",
+      "summary": "Google zawarło ugodę z amerykańską FTC i zapłaci rekordowy miliard dolarów w związku z zarzucaniem firmie przymuszania dzieci do korzystania z narzędzi AI bez zgody rodziców. W odpowiedzi na krytykę koncern zapowiedział wprowadzenie opcji wyłączania funkcji sztucznej inteligencji w wyszukiwarce dla szkół i rodzin.",
+      "category": "AI i technologia",
+      "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+      "story_id": "s-99f4568db17c6fef"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Anthropic publikuje setki potencjalnych odkryć biologicznych wygenerowanych przez sztuczną inteligencję",
+      "summary": "Firma Anthropic wykorzystała model Claude do analizy publicznych danych genomicznych, co doprowadziło do sformułowania tysięcy hipotez badawczych. Na dalsze badania nad tymi odkryciami przeznaczono granty o łącznej wartości do 100 milionów dolarów.",
+      "category": "AI i technologia",
+      "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+      "story_id": "s-d2dbc726774d38f7"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Rosyjski atak balistyczny na Kijów: są zabici i ranni",
+      "summary": "Rosja przeprowadziła atak rakietowy na Kijów, w wyniku którego zginęło siedem osób, a kilkanaście zostało rannych. Atak przerwał dwudniową ciszę w alarmach przeciwlotniczych w stolicy Ukrainy.",
+      "category": "Świat i geopolityka",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DRzNMdEhobzd2UG9UUjJORkI0eWtjeFk1U0w0bFdoV1lCeDRzOGxLUlpoeFFTOW9iZXJGdjNSSEJHUG5BLVNwZmNvTkhhZ1B5akFHRmE2WEpGUFhhdUNqb3BuOTXSAXBBVV95cUxNRXpQdkZnak9aV1VvLU1WaWNDWXlWQWw4dkg3NmEyZUNTZWVQTTVQdlJoNk9MeFk1WV9udnlucVotN3ZVaHo5b1p5Q1pzakIzVmhrejdSQWF6Qm03cnM5bWJyY0dfQzk5UE9YMFpPWncy?oc=5",
+      "story_id": "s-bbdaf8fb541527e7"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Europa przeznacza 260 milionów euro na niezależny program lotów załogowych",
+      "summary": "Ministrowie państw członkowskich Europejskiej Agencji Kosmicznej zatwierdzili fundusz na rozpoczęcie historycznego projektu załogowego. Decyzja ma na celu wzmocnienie niezależności kontynentu w przestrzeni kosmicznej w obliczu napięć geopolitycznych.",
+      "category": "Kosmos",
+      "url": "https://www.theguardian.com/science/2026/dec/15/europe-space-flight-independent-power-esa",
+      "story_id": "s-4ed17129d10892fc"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Spadek akcji Nvidii i wycena rynkowa",
+      "summary": "Akcje Nvidii spadły o 3%, co oznacza wymazanie 50% wartości rynkowej spółki od październikowego szczytu. Kurs akcji spadł poniżej 120 dolarów, a Jensen Huang odnotował duże straty majątkowe.",
+      "category": "Finanse i inwestowanie",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRVBVZTA4d0FMZFE2TFh1dGFXa01VdTJFdVpBbExjUWdVSWNuRlRsS2Q3VEFaSlZZcVdTTE9nM2plZktIQkVIcksxekZMWFhxczVKOWw1R0IzX3dGQ3NKLVd5N3RodlBYcGd3aVdNZUVCN0Q2aC1QSnVJNlBudUdDZ3hRUmpXNGR1MEhiSDF0OU1SdExoUUdrZTF4SzNSZHliWTRLdF9BNEJoeE85Rm04cEphVnIwNTVySHh1SQ?oc=5",
+      "story_id": "s-7bd0e51c8c965083"
+    }
+  ],
+  "trends": [
+    {
+      "category": "Świat i geopolityka",
+      "count": 32
+    },
+    {
+      "category": "AI i technologia",
+      "count": 29
+    },
+    {
+      "category": "Nauka",
+      "count": 12
+    }
+  ],
+  "watch_next": [],
+  "source": "public_archive"
+}
