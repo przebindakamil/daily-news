@@ -1,0 +1,793 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-28T17:08:04.160844+00:00",
+  "coverage_start": "2026-12-26T23:00:00+00:00",
+  "coverage_end": "2026-12-27T23:00:00+00:00",
+  "top_of_day": [
+    {
+      "title": "Andy Burnham zapowiada działania na rzecz szybszego przekazania zamrożonych rosyjskich aktywów Ukrainie",
+      "summary": "Premier Andy Burnham zapowiedział zintensyfikowanie starań z europejskimi liderami, aby udostępnić Ukrainie miliardy funtów zamrożonych rosyjskich funduszy. Środki te miałyby wesprzeć ukraiński wysiłek wojenny i potencjalnie pomóc w zakończeniu konfliktu do przyszłych świąt Bożego Narodzenia.",
+      "why_it_matters": "Udostępnienie 223 miliardów funtów z suwerennych funduszy mogłoby diametralnie zmienić sytuację Ukrainy w wojnie z Rosją.",
+      "category": "Świat i geopolityka",
+      "topics": [
+        "Rosja",
+        "Ukraina",
+        "Zamrożone aktywa",
+        "Andy Burnham"
+      ],
+      "editorial_score": 10.25,
+      "digest_text": "Premier Andy Burnham zadeklarował, że będzie silniej naciskać na europejskich liderów w sprawie znalezienia sposobu na przekazanie Ukrainie miliardów funtów w postaci zamrożonych rosyjskich aktywów. Według jego słów uwolnienie 223 miliardów funtów w funduszach suwerennych mogłoby okazać się kluczowe dla ukraińskiego wysiłku w wojnie i potencjalnie przyczynić się do jej zakończenia do przyszłorocznych świąt Bożego Narodzenia. Deklaracja ta zbiegła się w czasie z wznowieniem rosyjskich ataków na Kijów tuż po zakończeniu 48-godzinnego rozejmu bożonarodzeniowego, w wyniku których w drugi dzień świąt zginęła co najmniej jedna osoba.",
+      "source": "World news | The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
+      "published_at": "2026-12-27T12:44:01+00:00",
+      "full_text_used": false,
+      "related_sources": [],
+      "fact_review": {
+        "checked": false,
+        "numeric_warning_count": 0,
+        "name_warning_count": 0
+      },
+      "canonical_url": "https://theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
+      "source_count": 1,
+      "publisher_count": 1,
+      "source_count_label": "publikacji",
+      "story_id": "s-00b28ca5d5088d55",
+      "is_update": false,
+      "story_timeline": [],
+      "what_changed": [],
+      "link_status": "reachable"
+    },
+    {
+      "title": "Donald Trump ostrzega Republikanów przed ustawą o eksporcie chipów do Chin",
+      "summary": "Prezydent Donald Trump przesłał kongresmenom Partii Republikańskiej ostrzeżenie, że nowe ograniczenia eksportowe dotyczące chipów mogą uczynić atak na Tajwan nieuniknionym. Ustawa, która została przyjęta przez obie izby jednomyślnie, ma stać się prawem przed końcem roku, chyba że Trump ją zawetuje.",
+      "why_it_matters": "Kontrowersje wokół restrykcji na zaawansowane czipy ostro zaostrzają relacje USA z Chinami i wywołują napięcia polityczne w Waszyngtonie.",
+      "category": "Biznes i startupy",
+      "topics": [
+        "Tajwan",
+        "USA",
+        "Chipy",
+        "Donald Trump"
+      ],
+      "editorial_score": 10.25,
+      "digest_text": "Wiadomość wysłana w imieniu prezydenta Donalda Trumpa ostrzegła kongresmenów Partii Republikańskiej, że nowe przepisy dotyczące kontroli eksportu chipów mogłyby doprowadzić do sytuacji przypominającej III wojnę światową. Komunikat ten kontrastował ze wcześniejszą deklaracją Trumpa, w której zapowiedział podpisanie ustawy po jej zapoznaniu się z nią. W reakcji na plany legislacyjne Chiny zapowiedziały podjęcie zdecydowanych kontrposunięć. W przesłanej wiadomości Trump wyraził niezadowolenie z pogorszenia relacji z Chinami, oceniając, że dotychczasowy stan pokoju i harmonii zmienił się w nastawienie wojenne, a chiński atak na Tajwan stał się przez to nieunikniony. Kwestia dostępu Chin do zaawansowanych chipów sztucznej inteligencji znalazła się w centrum uwagi m.in. w związku ze skandalem wokół Jensena Huanga z Nvidii. Kongres przyjął ustawę o nowych kontrolach eksportowych w głosowaniach, w których obie izby wykazały jednomyślność, a projekt ma stać się obowiązującym prawem przed końcem roku, o ile prezydent nie zdecyduje się na weto.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "published_at": "2026-12-27T22:15:00+00:00",
+      "full_text_used": true,
+      "related_sources": [],
+      "fact_review": {
+        "checked": false,
+        "numeric_warning_count": 0,
+        "name_warning_count": 0
+      },
+      "canonical_url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
+      "source_count": 1,
+      "publisher_count": 1,
+      "source_count_label": "publikacji",
+      "story_id": "s-7f526381658765fe",
+      "is_update": false,
+      "story_timeline": [],
+      "what_changed": [],
+      "link_status": "reachable"
+    },
+    {
+      "title": "Jak chińskie samochody elektryczne stały się zagrożeniem dla rynku w USA",
+      "summary": "Wieloletni analityk branży motoryzacyjnej Michael Dunne analizuje drogę Chin do pozycji lidera w dziedzinie pojazdów elektrycznych. Wskazuje przy tym na kluczową rolę Tesli w stymulowaniu tamtejszego rynku oraz wyzwania stojące przed zachodnimi producentami.",
+      "why_it_matters": "Ekspansja chińskich aut elektrycznych i dominacja technologiczna stanowią egzystencjalne zagrożenie dla tradycyjnego amerykańskiego przemysłu motoryzacyjnego.",
+      "category": "AI i technologia",
+      "topics": [
+        "Chiny",
+        "Samochody elektryczne",
+        "Motoryzacja",
+        "USA"
+      ],
+      "editorial_score": 9.9,
+      "digest_text": "Transformacja globalnego przemysłu motoryzacyjnego doprowadziła do sytuacji, w której chińskie pojazdy elektryczne stają się realnym wyzwaniem dla zachodnich rynków. Michael Dunne, autor książki Car Wars i ekspert z wieloletnim doświadczeniem w Chinach, wskazuje na momenty zwrotne, które wyniosły Państwo Środka na pozycję lidera. Kluczowym elementem strategii była inicjatywa Made in China 2025 zaprezentowana przez Xi Jinpinga, która zakładała masowe inwestycje w nowatorskie technologie, baterie oraz pojazdy elektryczne. Znaczącym katalizatorem okazało się również zaproszenie Tesli do otwarcia gigafabryki w Szanghaju, co całkowicie zmieniło postrzeganie aut elektrycznych przez chińskich konsumentów i dało impuls tamtejszym przedsiębiorcom. Chińskie firmy, wspierane przez technologicznych miliarderów, sprawnie połączyły produkcję samochodów z nowoczesną elektroniką użytkową i oprogramowaniem, zostawiając w tyle tradycyjne koncerny z Detroit. Podczas gdy amerykańskie firmy motoryzacyjne tracili miliardy dolarów na próbach dostosowania się do nowych trendów i rozwoju oprogramowania, Chiny zyskały gigantyczną nadwyżkę produkcyjną. Sytuacja ta zmusza chińskich producentów do szukania rynków zbytu poza granicami kraju za sprawą potężnego wzrostu eksportu, co stawia zachodnich legislatorów i producentów przed koniecznością obrony własnych rynków oraz łańcuchów dostaw.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+      "published_at": "2026-12-27T07:00:00-05:00",
+      "full_text_used": true,
+      "related_sources": [],
+      "fact_review": {
+        "checked": false,
+        "numeric_warning_count": 0,
+        "name_warning_count": 0
+      },
+      "canonical_url": "https://theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+      "source_count": 1,
+      "publisher_count": 1,
+      "source_count_label": "publikacji",
+      "story_id": "s-197e6073a0eb5056",
+      "is_update": false,
+      "story_timeline": [],
+      "what_changed": [],
+      "link_status": "unverified"
+    }
+  ],
+  "top_stories": [
+    {
+      "title": "Andy Burnham zapowiada działania na rzecz szybszego przekazania zamrożonych rosyjskich aktywów Ukrainie",
+      "summary": "Premier Andy Burnham zapowiedział zintensyfikowanie starań z europejskimi liderami, aby udostępnić Ukrainie miliardy funtów zamrożonych rosyjskich funduszy. Środki te miałyby wesprzeć ukraiński wysiłek wojenny i potencjalnie pomóc w zakończeniu konfliktu do przyszłych świąt Bożego Narodzenia.",
+      "why_it_matters": "Udostępnienie 223 miliardów funtów z suwerennych funduszy mogłoby diametralnie zmienić sytuację Ukrainy w wojnie z Rosją.",
+      "category": "Świat i geopolityka",
+      "topics": [
+        "Rosja",
+        "Ukraina",
+        "Zamrożone aktywa",
+        "Andy Burnham"
+      ],
+      "editorial_score": 10.25,
+      "digest_text": "Premier Andy Burnham zadeklarował, że będzie silniej naciskać na europejskich liderów w sprawie znalezienia sposobu na przekazanie Ukrainie miliardów funtów w postaci zamrożonych rosyjskich aktywów. Według jego słów uwolnienie 223 miliardów funtów w funduszach suwerennych mogłoby okazać się kluczowe dla ukraińskiego wysiłku w wojnie i potencjalnie przyczynić się do jej zakończenia do przyszłorocznych świąt Bożego Narodzenia. Deklaracja ta zbiegła się w czasie z wznowieniem rosyjskich ataków na Kijów tuż po zakończeniu 48-godzinnego rozejmu bożonarodzeniowego, w wyniku których w drugi dzień świąt zginęła co najmniej jedna osoba.",
+      "source": "World news | The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
+      "published_at": "2026-12-27T12:44:01+00:00",
+      "full_text_used": false,
+      "related_sources": [],
+      "fact_review": {
+        "checked": false,
+        "numeric_warning_count": 0,
+        "name_warning_count": 0
+      },
+      "canonical_url": "https://theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
+      "source_count": 1,
+      "publisher_count": 1,
+      "source_count_label": "publikacji",
+      "story_id": "s-00b28ca5d5088d55",
+      "is_update": false,
+      "story_timeline": [],
+      "what_changed": [],
+      "link_status": "reachable"
+    },
+    {
+      "title": "Donald Trump ostrzega Republikanów przed ustawą o eksporcie chipów do Chin",
+      "summary": "Prezydent Donald Trump przesłał kongresmenom Partii Republikańskiej ostrzeżenie, że nowe ograniczenia eksportowe dotyczące chipów mogą uczynić atak na Tajwan nieuniknionym. Ustawa, która została przyjęta przez obie izby jednomyślnie, ma stać się prawem przed końcem roku, chyba że Trump ją zawetuje.",
+      "why_it_matters": "Kontrowersje wokół restrykcji na zaawansowane czipy ostro zaostrzają relacje USA z Chinami i wywołują napięcia polityczne w Waszyngtonie.",
+      "category": "Biznes i startupy",
+      "topics": [
+        "Tajwan",
+        "USA",
+        "Chipy",
+        "Donald Trump"
+      ],
+      "editorial_score": 10.25,
+      "digest_text": "Wiadomość wysłana w imieniu prezydenta Donalda Trumpa ostrzegła kongresmenów Partii Republikańskiej, że nowe przepisy dotyczące kontroli eksportu chipów mogłyby doprowadzić do sytuacji przypominającej III wojnę światową. Komunikat ten kontrastował ze wcześniejszą deklaracją Trumpa, w której zapowiedział podpisanie ustawy po jej zapoznaniu się z nią. W reakcji na plany legislacyjne Chiny zapowiedziały podjęcie zdecydowanych kontrposunięć. W przesłanej wiadomości Trump wyraził niezadowolenie z pogorszenia relacji z Chinami, oceniając, że dotychczasowy stan pokoju i harmonii zmienił się w nastawienie wojenne, a chiński atak na Tajwan stał się przez to nieunikniony. Kwestia dostępu Chin do zaawansowanych chipów sztucznej inteligencji znalazła się w centrum uwagi m.in. w związku ze skandalem wokół Jensena Huanga z Nvidii. Kongres przyjął ustawę o nowych kontrolach eksportowych w głosowaniach, w których obie izby wykazały jednomyślność, a projekt ma stać się obowiązującym prawem przed końcem roku, o ile prezydent nie zdecyduje się na weto.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "published_at": "2026-12-27T22:15:00+00:00",
+      "full_text_used": true,
+      "related_sources": [],
+      "fact_review": {
+        "checked": false,
+        "numeric_warning_count": 0,
+        "name_warning_count": 0
+      },
+      "canonical_url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
+      "source_count": 1,
+      "publisher_count": 1,
+      "source_count_label": "publikacji",
+      "story_id": "s-7f526381658765fe",
+      "is_update": false,
+      "story_timeline": [],
+      "what_changed": [],
+      "link_status": "reachable"
+    },
+    {
+      "title": "Pogrzeb dowódcy Hezbollah po izraelskim nalocie w Bejrucie",
+      "summary": "Tłumy zwolenników Hezbollahu wzięły udział w pogrzebie dowódcy wojskowego Bilala Abu Issy, zabitego w izraelskim nalocie w Bejrucie. Atak ten jest najpoważniejszą eskalacją ze strony Izraela od objęcia funkcji premiera przez Gadiego Eisenkota.",
+      "why_it_matters": "Śmierć kluczowego dowódcy Hezbollahu grozi eskalacją konfliktu i ma poważne konsekwencje dla całego regionu Bliskiego Wschodu.",
+      "category": "Świat i geopolityka",
+      "topics": [
+        "Hezbollah",
+        "Izrael",
+        "Bliski Wschód",
+        "Gadi Eisenkot"
+      ],
+      "editorial_score": 10.05,
+      "digest_text": "Tłumy zwolenników wyszły na ulice Bejrutu, aby wziąć udział w pogrzebie najwyższego dowódcy wojskowego Hezbollahu, który został zassasynowany w izraelskim nalocie na południowe przedmieścia libańskiej stolicy. Siły Obronne Izraela poinformowały, że celem ataku był Bilal Abu Issa, szef sztabu wspieranego przez Iran ugrupowania, przebywający w kryjówce w rejonie Góry Liban w celu usunięcia bezpośredniego zagrożenia. Hezbollah potwierdził śmierć swojego starszego dowódcy dżihadu. Atak ten stanowi najpoważniejsze uderzenie Izraela w libańską organizację zbrojną od czasu, gdy Gadi Eisenkot zastąpił Benjamina Netanjahu na stanowisku premiera. Prezydent Libanu Joseph Aoun potępił nalot jako niedopuszczalny, twierdząc, że powiększa on serię naruszeń amerykańskiego porozumienia o zawieszeniu broni. Minister obrony Izraela Avigdor Lieberman oświadczył natomiast, że jego kraj będzie działał na wszystkich frontach, aby uniemożliwić wrogom odbudowę potencjału. Podczas ceremonii pogrzebowej przedstawiciel Hezbollahu ostrzegł, że zabójstwo otwiera nową fazę naznaczoną eskalacją, która przyniesie groźne konsekwencje nie tylko dla Libanu, lecz także dla całego regionu. Abu Issa był drugą osobą w hierarchii organizacji po sekretarzu generalnym Naimie Qassemie i trzecim wojskowym dowódcą Hezbollahu zabitym przez Izrael od października 2023 roku. Eksperci ds. Bliskiego Wschodu wskazują, że zabójstwo to może wywołać bezpośrednią reakcję Iranu, co stawia stabilność regionu pod dużym znakiem zapytania.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-27T17:51:10+00:00",
+      "full_text_used": true,
+      "related_sources": [],
+      "fact_review": {
+        "checked": false,
+        "numeric_warning_count": 0,
+        "name_warning_count": 0
+      },
+      "canonical_url": "https://bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "source_count": 1,
+      "publisher_count": 1,
+      "source_count_label": "publikacji",
+      "story_id": "s-aceb4453fa9105bd",
+      "is_update": false,
+      "story_timeline": [],
+      "what_changed": [],
+      "link_status": "reachable"
+    },
+    {
+      "title": "Jak chińskie samochody elektryczne stały się zagrożeniem dla rynku w USA",
+      "summary": "Wieloletni analityk branży motoryzacyjnej Michael Dunne analizuje drogę Chin do pozycji lidera w dziedzinie pojazdów elektrycznych. Wskazuje przy tym na kluczową rolę Tesli w stymulowaniu tamtejszego rynku oraz wyzwania stojące przed zachodnimi producentami.",
+      "why_it_matters": "Ekspansja chińskich aut elektrycznych i dominacja technologiczna stanowią egzystencjalne zagrożenie dla tradycyjnego amerykańskiego przemysłu motoryzacyjnego.",
+      "category": "AI i technologia",
+      "topics": [
+        "Chiny",
+        "Samochody elektryczne",
+        "Motoryzacja",
+        "USA"
+      ],
+      "editorial_score": 9.9,
+      "digest_text": "Transformacja globalnego przemysłu motoryzacyjnego doprowadziła do sytuacji, w której chińskie pojazdy elektryczne stają się realnym wyzwaniem dla zachodnich rynków. Michael Dunne, autor książki Car Wars i ekspert z wieloletnim doświadczeniem w Chinach, wskazuje na momenty zwrotne, które wyniosły Państwo Środka na pozycję lidera. Kluczowym elementem strategii była inicjatywa Made in China 2025 zaprezentowana przez Xi Jinpinga, która zakładała masowe inwestycje w nowatorskie technologie, baterie oraz pojazdy elektryczne. Znaczącym katalizatorem okazało się również zaproszenie Tesli do otwarcia gigafabryki w Szanghaju, co całkowicie zmieniło postrzeganie aut elektrycznych przez chińskich konsumentów i dało impuls tamtejszym przedsiębiorcom. Chińskie firmy, wspierane przez technologicznych miliarderów, sprawnie połączyły produkcję samochodów z nowoczesną elektroniką użytkową i oprogramowaniem, zostawiając w tyle tradycyjne koncerny z Detroit. Podczas gdy amerykańskie firmy motoryzacyjne tracili miliardy dolarów na próbach dostosowania się do nowych trendów i rozwoju oprogramowania, Chiny zyskały gigantyczną nadwyżkę produkcyjną. Sytuacja ta zmusza chińskich producentów do szukania rynków zbytu poza granicami kraju za sprawą potężnego wzrostu eksportu, co stawia zachodnich legislatorów i producentów przed koniecznością obrony własnych rynków oraz łańcuchów dostaw.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+      "published_at": "2026-12-27T07:00:00-05:00",
+      "full_text_used": true,
+      "related_sources": [],
+      "fact_review": {
+        "checked": false,
+        "numeric_warning_count": 0,
+        "name_warning_count": 0
+      },
+      "canonical_url": "https://theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+      "source_count": 1,
+      "publisher_count": 1,
+      "source_count_label": "publikacji",
+      "story_id": "s-197e6073a0eb5056",
+      "is_update": false,
+      "story_timeline": [],
+      "what_changed": [],
+      "link_status": "unverified"
+    },
+    {
+      "title": "Radomir Saičić ogłasza zwycięstwo w wyborach prezydenckich w Serbii",
+      "summary": "Profesor chemii i debiutant polityczny Radomir Saičić ogłosił zwycięstwo w wyborach prezydenckich w Serbii. Głosowanie zostało zbojkotowane przez główną opozycję, a ruch studencki umocnił swoją pozycję.",
+      "why_it_matters": "To historyczny moment oznaczający polityczne przetasowanie i sukces ruchu studenckiego w Serbii.",
+      "category": "Świat i geopolityka",
+      "topics": [
+        "Serbia",
+        "Wybory prezydenckie",
+        "Radomir Saičić",
+        "Ruch studencki"
+      ],
+      "editorial_score": 9.85,
+      "digest_text": "Profesor chemii i polityczny debiutant Radomir Saičić ogłosił swoje zwycięstwo w wyborach prezydenckich w Serbii. Według danych państwowej komisji wyborczej, po przeliczeniu głosów z niemal 98 procent lokali wyborczych, Saičić zdobył 84,75 procent poparcia. Wybory te odbyły się w sytuacji bojkotu ze strony głównej opozycji. Wygrana polityka stanowi domknięcie i ugruntowanie historycznego triumfu ruchu studenckiego, który w październiku odniósł sukces w konfrontacji z długo rządzącymi nacjonalistami.",
+      "source": "World news | The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+      "published_at": "2026-12-27T22:33:48+00:00",
+      "full_text_used": false,
+      "related_sources": [],
+      "fact_review": {
+        "checked": false,
+        "numeric_warning_count": 0,
+        "name_warning_count": 0
+      },
+      "canonical_url": "https://theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+      "source_count": 1,
+      "publisher_count": 1,
+      "source_count_label": "publikacji",
+      "story_id": "s-988cf6d80b08424c",
+      "is_update": false,
+      "story_timeline": [],
+      "what_changed": [],
+      "link_status": "reachable"
+    },
+    {
+      "title": "Unia Europejska zapowiada wycofanie klatek porodowych dla macioren",
+      "summary": "Komisja Europejska zapowiedziała przygotowanie projektu przepisów wycofujących klatki porodowe dla świń. Zmiany te są odpowiedzią na społeczny sprzeciw wobec trzymania zwierząt w klatkach.",
+      "why_it_matters": "Decyzja ta oznacza istotny zwrot w unijnej polityce dobrostanu zwierząt hodowlanych.",
+      "category": "Świat i geopolityka",
+      "topics": [
+        "UE",
+        "Prawa zwierząt",
+        "Rolnictwo",
+        "Klatki dla świń"
+      ],
+      "editorial_score": 9.7,
+      "digest_text": "Praktyka przetrzymywania matkowych świń w klatkach, które szkodzą ich zdrowiu i dobrostanowi, zostanie oficjalnie zakończona na mocy nadchodzących unijnych przepisów. Odpowiedzialny za dobrostan zwierząt komisarz europejski Olivér Várhelyi potwierdził w grudniu, że w drugim kwartale 2027 roku przedstawi długo oczekiwany projekt legislacyjny dotyczący dobrostanu świń. Rzecznik Komisji Europejskiej przekazał, że nowe prawo przyniesie przejście z systemu klatkowego na systemy kojcowe. Inicjatywa ta jest bezpośrednią odpowiedzią na powszechny publiczny sprzeciw wobec trzymania zwierząt w zamknięciu i ma objąć również propozycje zakazu klatek dla kur oraz uśmiercania jednodniowych kurcząt męskich.",
+      "source": "World news | The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/27/pig-farrowing-crates-phased-out-eu-legislation-animals-hens-cages",
+      "published_at": "2026-12-27T07:00:46+00:00",
+      "full_text_used": false,
+      "related_sources": [],
+      "fact_review": {
+        "checked": false,
+        "numeric_warning_count": 0,
+        "name_warning_count": 0
+      },
+      "canonical_url": "https://theguardian.com/world/2026/dec/27/pig-farrowing-crates-phased-out-eu-legislation-animals-hens-cages",
+      "source_count": 1,
+      "publisher_count": 1,
+      "source_count_label": "publikacji",
+      "story_id": "s-0cb1c3af6282bce3",
+      "is_update": false,
+      "story_timeline": [],
+      "what_changed": [],
+      "link_status": "reachable"
+    },
+    {
+      "title": "Popularne leki mogą zwiększać ryzyko migotania przedsionków i udaru",
+      "summary": "Eksperci ostrzegają, że powszechnie stosowane leki przeciwcholinergiczne mogą wiązać się z wyższym ryzykiem wystąpienia niebezpiecznego zaburzenia rytmu serca. Długoterminowe przyjmowanie takich preparatów, stosowanych m.in. na alergię czy chorobę lokomocyjną, może zwiększać szanse na rozwój migotania przedsionków.",
+      "why_it_matters": "Wskazuje na potencjalne, ukryte zagrożenia zdrowotne związane z powszechnie używanymi lekami bez recepty i na receptę.",
+      "category": "Zdrowie",
+      "topics": [
+        "Leki",
+        "Zdrowie serca",
+        "Migotanie przedsionków",
+        "Badania medyczne"
+      ],
+      "editorial_score": 9.65,
+      "digest_text": "Eksperci medyczni zwracają uwagę na potencjalne zagrożenia związane z długotrwałym stosowaniem popularnych leków. Ostrzeżenia dotyczą preparatów o działaniu przeciwcholinergicznym, takich jak leki na alergię czy chorobę lokomocyjną. Według doniesień naukowych mogą one w cichy sposób wywoływać zaburzenia rytmu serca, w tym niebezpieczne migotanie przedsionków, które wiąże się ze zwiększonym ryzykiem udaru. Informacje te rzucają nowe światło na bezpieczeństwo codziennie zażywanych substancji i podkreślają potrzebę ostrożności przy ich długoterminowym stosowaniu.",
+      "source": "Fox News",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNzFnbGdlbm5CdmpmNTdkVFNKelpWRDhxTEhleGxFazVuZGlTanRjMzJBSGxMb3l6S0R4c0dHcDF1aGduaW9lbzZnQjNoaF8xSkdvRWE5R0p4b3VBVEhTeXBxemZXQ0NlNVQ5bl9PUjh4VzVCOWZNWU95WXZ4T0k3LWZ0amRmU2Q5UnZIb0RrbEdSVmV0bTMzQWZBb05tNHYxczNlQmFSYjV6Z01ENnJlbGJLU3d1d9IBuwFBVV95cUxORXJrMkxfTm9DX3dTUGFOaWRIcTdSY1JUbWJsUWo2RUtMdU1WV01MNnNPUXRDbjVxYzlKSk1uamdReXl6T3V0X29yOGVDeEs0c1NGSDNfX3o0eUNQaTdreWczZWR1cXdQWUxZY093bU5uV1hvZmVtbFpmcWs2QVB4VFZ1Y2liMjR4bGJEV0R1R2VHWW5tVWdvMklwN3M2WnZ4NGpmS3IzeHlGXzVMakt5S2ZEVGFCcFJEOVVF?oc=5",
+      "published_at": "2026-12-27T17:10:10+00:00",
+      "full_text_used": false,
+      "related_sources": [],
+      "fact_review": {
+        "checked": false,
+        "numeric_warning_count": 0,
+        "name_warning_count": 0
+      },
+      "canonical_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNzFnbGdlbm5CdmpmNTdkVFNKelpWRDhxTEhleGxFazVuZGlTanRjMzJBSGxMb3l6S0R4c0dHcDF1aGduaW9lbzZnQjNoaF8xSkdvRWE5R0p4b3VBVEhTeXBxemZXQ0NlNVQ5bl9PUjh4VzVCOWZNWU95WXZ4T0k3LWZ0amRmU2Q5UnZIb0RrbEdSVmV0bTMzQWZBb05tNHYxczNlQmFSYjV6Z01ENnJlbGJLU3d1d9IBuwFBVV95cUxORXJrMkxfTm9DX3dTUGFOaWRIcTdSY1JUbWJsUWo2RUtMdU1WV01MNnNPUXRDbjVxYzlKSk1uamdReXl6T3V0X29yOGVDeEs0c1NGSDNfX3o0eUNQaTdreWczZWR1cXdQWUxZY093bU5uV1hvZmVtbFpmcWs2QVB4VFZ1Y2liMjR4bGJEV0R1R2VHWW5tVWdvMklwN3M2WnZ4NGpmS3IzeHlGXzVMakt5S2ZEVGFCcFJEOVVF?oc=5",
+      "source_count": 1,
+      "publisher_count": 0,
+      "source_count_label": "publikacji",
+      "story_id": "s-1cec4b6499a0f29d",
+      "is_update": false,
+      "story_timeline": [],
+      "what_changed": [],
+      "link_status": "reachable"
+    },
+    {
+      "title": "Google wprowadza zabezpieczenia w modelach Gemini, by chronić kryptografię",
+      "summary": "Google aktualizuje swoje modele sztucznej inteligencji, aby uniemożliwić im osłabianie powszechnie stosowanych systemów kryptograficznych. Decyzja ta jest odpowiedzią na obawy dotyczące bezpieczeństwa cyfrowej infrastruktury oraz naciski ze strony rządu USA.",
+      "why_it_matters": "Dotyka kluczowego problemu bezpieczeństwa cyfrowego oraz granic autonomii modeli AI w kontekście ochrony danych i kryptografii.",
+      "category": "AI i technologia",
+      "topics": [
+        "Google",
+        "Gemini",
+        "Kryptografia",
+        "Sztuczna inteligencja"
+      ],
+      "editorial_score": 9.5,
+      "digest_text": "Google podjęło kroki mające na celu zapobieganie wykorzystywaniu najnowszych modeli AI z rodziny Gemini do naruszania i osłabiania szeroko stosowanych systemów kryptograficznych. Decyzja ta wpisuje się w szerszy kontekst obaw o bezpieczeństwo cyfrowego internetu oraz niedawnych dyskusji rządu Stanów Zjednoczonych z wiodącymi firmami technologicznymi na temat modernizacji infrastruktury cybernetycznej. W ramach działań zapobiegawczych zaktualizowano politykę dotyczącą generatywnej sztucznej inteligencji oraz wprowadzono konkretne blokady w modelach takich jak Carbon i Neon. Ograniczenia mają uniemożliwić redukcję założeń bezpieczeństwa bazujących na kryptografii, choć firma zapewnia, że nowe zabezpieczenia nie utrudnią prac nad przejściem na kryptografię postkwantową ani codziennej pracy deweloperów. Mimo obaw społeczności o nadmierne restrykcje, Google deklaruje, że wpływ na legalne zastosowania naukowe i edukacyjne będzie minimalny.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "published_at": "2026-12-27T19:32:22+00:00",
+      "full_text_used": true,
+      "related_sources": [],
+      "fact_review": {
+        "checked": false,
+        "numeric_warning_count": 0,
+        "name_warning_count": 0
+      },
+      "canonical_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+      "source_count": 1,
+      "publisher_count": 1,
+      "source_count_label": "publikacji",
+      "story_id": "s-20ffc8394e1413d4",
+      "is_update": false,
+      "story_timeline": [],
+      "what_changed": [],
+      "link_status": "reachable"
+    },
+    {
+      "title": "Tajny raport o stanie armii USA i potencjalnych zagrożeniach",
+      "summary": "Wyciekł tajny raport po amerykańskim ataku na Iran, który obnaża słabości logistyczne i materiałowe sił zbrojnych USA. Odbudowa zapasów broni może zająć nawet dekadę, co stwarza ryzyko wykorzystania sytuacji przez Chiny.",
+      "why_it_matters": "Raport obnaża poważne luki w amerykańskim potencjał obronnym, co wpływa na globalną równowagę sił i bezpieczeństwo sojuszników.",
+      "category": "Świat i geopolityka",
+      "topics": [
+        "USA",
+        "Armia USA",
+        "Chiny",
+        "Raport wojskowy",
+        "Iran"
+      ],
+      "editorial_score": 9.15,
+      "digest_text": "Do mediów przedostały się informacje dotyczące tajnego raportu podsumowującego skutki i zaplecze operacyjne po ataku Stanów Zjednoczonych na Iran. Dokument przedstawia krytyczną ocenę stanu amerykańskich sił zbrojnych, wskazując na poważne problemy w gotowości bojowej oraz logistyce. Według analiz odbudowa uszczuplonych zapasów nowoczesnej broni może zająć Stanom Zjednoczonym nawet do dziesięciu lat. Sytuacja ta budzi obawy o zdolność kraju do odstraszania innych mocarstw oraz wywiązania się ze zobowiązań wobec sojuszników. Eksperci i media zwracają uwagę, że moment słabości w amerykańskim arsenale może zostać strategicznie wykorzystany przez Chiny. Odkryte niedociągnięcia stawiają pod znakiem zapytania dotychczasowe postrzeganie potęgi militarnej Waszyngtonu na Bliskim Wschodzie i w skali globalnej.",
+      "source": "Rzeczpospolita",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZzVJdTE4N3pBSkxjMzdNWXFiaW1OS1lkaW8xTURkMU90c1NQTXA0TmUza0h1RWVIN3RiV0R1cjloczNvdEVncHRNcWU0eHMtcVllclRPMjVxMFNZNU0tSTBNMjhhdHgzZHJwdzd6YkRFclZhN2pBR2xWYVBqQk1rYV9reEw3dTBnRHh4d01zN0JZSF9teFVtSTBKTWRfb3BzV2htNGtoSUp4YlA2WGswQ0lkUVUtZFhENklZcTR5ZkFpNjFq?oc=5",
+      "published_at": "2026-12-27T21:12:03+00:00",
+      "full_text_used": false,
+      "related_sources": [],
+      "fact_review": {
+        "checked": false,
+        "numeric_warning_count": 0,
+        "name_warning_count": 0
+      },
+      "canonical_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZzVJdTE4N3pBSkxjMzdNWXFiaW1OS1lkaW8xTURkMU90c1NQTXA0TmUza0h1RWVIN3RiV0R1cjloczNvdEVncHRNcWU0eHMtcVllclRPMjVxMFNZNU0tSTBNMjhhdHgzZHJwdzd6YkRFclZhN2pBR2xWYVBqQk1rYV9reEw3dTBnRHh4d01zN0JZSF9teFVtSTBKTWRfb3BzV2htNGtoSUp4YlA2WGswQ0lkUVUtZFhENklZcTR5ZkFpNjFq?oc=5",
+      "source_count": 1,
+      "publisher_count": 0,
+      "source_count_label": "publikacji",
+      "story_id": "s-b09e6b5ba8ce0e08",
+      "is_update": false,
+      "story_timeline": [],
+      "what_changed": [],
+      "link_status": "reachable"
+    },
+    {
+      "title": "Tragiczny napór tłumu na stadionie w Kamerunie przed koncertem",
+      "summary": "Co najmniej 21 osób zginęło, a 31 zostało rannych w wyniku wybuchu paniki i napotkania ścisku na stadionie wojskowym w stolicy Kamerunu, Jaunde. Do tragedii doszło, gdy tysiące fanów próbowało sforsować zbyt małe wejścia na koncert francusko-kongoleskiego rapera Tiakoli.",
+      "why_it_matters": "To kolejna masowa tragedia na obiekcie masowym, która zwraca uwagę na drastyczne błędy w organizacji i zabezpieczeniu imprez masowych.",
+      "category": "Świat i geopolityka",
+      "topics": [
+        "Kamerun",
+        "Wypadek",
+        "Koncert",
+        "Yaounde",
+        "Tiakola"
+      ],
+      "editorial_score": 9.0,
+      "digest_text": "W Jaunde, stolicy Kamerunu, doszło do wielkiej tragedii podczas koncertu popularnego francusko-kongoleskiego rapera Tiakoli. W sobotnią noc przed stadionem wojskowym zgromadziły się tysiące fanów pragnących wziąć udział w wydarzeniu. W pewnym momencie sytuacja wymknęła się spod kontroli, gdy tłum zaczął napierać na zbyt małe i nieliczne wejścia prowadzące na teren obiektu. W powstałym ścisku i panice śmierć poniosło co najmniej 21 osób, a kolejne 31 odniosło obrażenia i zostało rannych. Świadkowie wydarzenia relacjonują dramatyczne sceny walki o przetrwanie w napierającej masie ludzi. Służby ratunkowe natychmiast ruszyły z pomocą poszkodowanym, jednak bilans ofiar okazał się tragiczny, obnażając poważne problemy z zabezpieczeniem logistycznym i przepustowością miejskich obiektów.",
+      "source": "World news | The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+      "published_at": "2026-12-27T16:48:23+00:00",
+      "full_text_used": false,
+      "related_sources": [],
+      "fact_review": {
+        "checked": false,
+        "numeric_warning_count": 0,
+        "name_warning_count": 0
+      },
+      "canonical_url": "https://theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+      "source_count": 1,
+      "publisher_count": 1,
+      "source_count_label": "publikacji",
+      "story_id": "s-45b9eacde0c58e59",
+      "is_update": false,
+      "story_timeline": [],
+      "what_changed": [],
+      "link_status": "reachable"
+    }
+  ],
+  "more_stories": [
+    {
+      "title": "Spacer kosmiczny astronautów na Międzynarodowej Stacji Kosmicznej",
+      "summary": "Anil Menon i Joshua Kutryk spędzili kilka godzin na naprawie uszkodzonej pompy na Międzynarodowej Stacji Kosmicznej. Misja wymagała przeprowadzenia precyzyjnych prac konserwacyjnych w przestrzeni kosmicznej.",
+      "why_it_matters": "Zapewnia sprawne działanie kluczowych systemów podtrzymywania życia na stacji orbitalnej.",
+      "category": "Kosmos",
+      "topics": [
+        "ISS",
+        "Kosmos",
+        "Spacer kosmiczny",
+        "Astronauci"
+      ],
+      "editorial_score": 8.9,
+      "digest_text": "Astronauci Anil Menon i Joshua Kutryk przeprowadzili misję poza Międzynarodową Stacją Kosmiczną, której głównym celem była naprawa wadliwie działającej pompy. Prace trwały kilka godzin i wymagały od członków załogi wykonania skomplikowanych zadań technicznych w trudnych warunkach panujących w otwartej przestrzeni kosmicznej. Tego typu operacje konserwacyjne są kluczowe dla utrzymania prawidłowego funkcjonowania stacji oraz zapewnienia bezpieczeństwa przebywającym na jej pokładzie astronautom.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cmx22pryr93yo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-27T21:44:10+00:00",
+      "full_text_used": false,
+      "related_sources": [
+        {
+          "source": "BBC News",
+          "url": "https://bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "fact_review": {
+        "checked": false,
+        "numeric_warning_count": 0,
+        "name_warning_count": 0
+      },
+      "canonical_url": "https://bbc.co.uk/news/videos/cmx22pryr93yo?at_medium=RSS&at_campaign=rss",
+      "source_count": 2,
+      "publisher_count": 1,
+      "source_count_label": "publikacji",
+      "story_id": "s-8ad64bca1a5aaa56",
+      "is_update": true,
+      "story_timeline": [
+        {
+          "date": "2026-12-25",
+          "title": "Spacer kosmiczny astronautów na Międzynarodowej Stacji Kosmicznej",
+          "summary": "Astronauto przeprowadzili sześciogodzinny spacer kosmiczny, aby naprawić awarię krytycznego systemu chłodzenia stacji. Prace zostały zakłócone przez problem ze złączem.",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOGJBRGJvVVQ0YXRpX2p1Umo4UFdDMkRMZlI4aTJiMDdpX2tiLW9yNEhPcVBHSm1oMlAwdlM5alR5NUZhZXdHYTJxMzNFZlpDQWg1UTlEWHc3NUg3UHVxLW8zbm1QNURtSkV4bHppTzJFTDZ2RXhHNTRQQ0ZLbDMtWl91Z3NuNVVxMkxZZXdzOHlhMENybWYwUmJrSkxvY3dEVDg4N2tvNEhaNGFDS2M3Y3RDRmdxYmIxZ29uT2Vn?oc=5"
+        }
+      ],
+      "what_changed": [
+        "Anil Menon i Joshua Kutryk spędzili kilka godzin na naprawie uszkodzonej pompy na Międzynarodowej Stacji Kosmicznej.",
+        "Misja wymagała przeprowadzenia precyzyjnych prac konserwacyjnych w przestrzeni kosmicznej."
+      ],
+      "link_status": "reachable"
+    },
+    {
+      "title": "Rekordowe opady śniegu i deszczu w Himalajach powodują lawiny i osunięcia ziemi",
+      "summary": "W zachodnich Himalajach odnotowano rekordowe opady śniegu i deszczu, które doprowadziły do śmierci co najmniej 12 osób. Sytuacja wywołała liczne lawiny, osunięcia ziemi oraz poważne utrudnienia komunikacyjne w regionie.",
+      "why_it_matters": "Ekstremalne warunki pogodowe zagrażają życiu mieszkańców i infrastrukturze w regionie himalajskim.",
+      "category": "Świat i geopolityka",
+      "topics": [
+        "Himalaje",
+        "El Nino",
+        "Lawiny",
+        "Pogoda"
+      ],
+      "editorial_score": 8.9,
+      "digest_text": "Rekordowe opady śniegu i deszczu w zachodnich Himalajach doprowadziły w ciągu ostatnich 48 godzin do śmierci co najmniej 12 osób oraz wywołały poważne utrudnienia w podróżowaniu. W niektórych rejonach indyjskiego Kaszmiru spadło od sześciu do dziewięciu stóp śniegu, a stacje pogodowe zanotowały najwyższe dobowe opady deszczu, sięgające 126,6 mm. Zjawisko to przewyższyło całkowite sumy opadów z jakiejkolwiek zimy w ostatniej dekadzie. Z kolei po drugiej stronie granicy, w pakistńskim Kaszmirze i regionie Gilgit Baltistan, trudne warunki pogodowe uszkodziły budynki oraz infrastrukturę, powodując obrażenia u ludzi.\n\nEksperci wskazują, że za ekstremalne zjawiska odpowiadają powolne, następujące po sobie niskociśnieniowe systemy z Zachodu, zwane zaburzeniami zachodnimi, które przynoszą zimne powietrze i wilgoć z Morza Arabskiego. Sytuację ma dodatkowo nasilać tegoroczne zjawisko El Niño, określane jako super El Niño, które przesuwa prądy strumieniowe bardziej na południe. Podkreśla się jednak, że choć w przeszłości w regionie występowały obfite opady bez obecności El Niño, obecne natężenie i długotrwałość zjawiska są wyjątkowe i wymagają dalszych badań naukowych.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-27T22:37:54+00:00",
+      "full_text_used": true,
+      "related_sources": [],
+      "fact_review": {
+        "checked": false,
+        "numeric_warning_count": 0,
+        "name_warning_count": 0
+      },
+      "canonical_url": "https://bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+      "source_count": 1,
+      "publisher_count": 1,
+      "source_count_label": "publikacji",
+      "story_id": "s-95793d0dcc3b1f1e",
+      "is_update": false,
+      "story_timeline": [],
+      "what_changed": [],
+      "link_status": "reachable"
+    },
+    {
+      "title": "Atak hakerski na Vodafone: naruszono dane ograniczonej liczby klientów",
+      "summary": "Operator komórkowy Vodafone poinformował, że grudniowy cyberatak doprowadził do naruszenia informacji dotyczących mniej niż 25 tysięcy klientów. Firma skontaktowała się z poszkodowanymi oraz powiadomiła organy ścigania i regulatorów.",
+      "why_it_matters": "Incydent pokazuje, że nawet największe sieci telekomunikacyjne pozostają narażone na cyberzagrożenia.",
+      "category": "AI i technologia",
+      "topics": [
+        "Vodafone",
+        "Cyberbezpieczeństwo",
+        "Wyciek danych",
+        "Wielka Brytania"
+      ],
+      "editorial_score": 8.9,
+      "digest_text": "Brytyjski operator komórkowy Vodafone ogłosił, że 22 grudnia padł oficjalną ofiarą cyberataku, w wyniku którego doszło do naruszenia ograniczonego zakresu informacji o niektórych użytkownikach. Według przekazanych danych problem dotknął mniej niż 25 000 abonentów największej sieci komórkowej w Wielkiej Brytanii. Przedstawiciele firmy potwierdzili w oficjalnym komunikacie, że nieautoryzowana strona trzecia uzyskała dostęp do wybranych danych klientów. \n\nWładze Vodafone natychmiast podjęły działania zaradcze. Klienci, których dotknął incydent, zostali powiadomieni bezpośrednio o całej sytuacji, rodzaju potencjalnie zagrożonych informacji oraz o krokach, jakie mogą podjąć w celu ochrony swojej prywatności. Ponadto spółka poinformowała o zdarzeniu odpowiednie organy ścigania oraz organy regulacyjne. Jak zapewniono, od momentu wykrycia naruszenia nie odnotowano żadnej dalszej podejrzanej aktywności w systemach firmy. \n\nPrzedstawiciele branży zwracają uwagę, że Wielka Brytania mierzy się w ostatnich miesiącach z rosnącą falą cyberataków napędzanych przez sztuczną inteligencję. Równocześnie w regionie Azji i Pacyfiku odnotowano nasilenie podobnych incydentów w okresie świątecznym, co stawia operatorów telekomunikacyjnych w stan najwyższej gotowości.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+      "published_at": "2026-12-27T17:18:49+00:00",
+      "full_text_used": true,
+      "related_sources": [],
+      "fact_review": {
+        "checked": false,
+        "numeric_warning_count": 0,
+        "name_warning_count": 0
+      },
+      "canonical_url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers",
+      "source_count": 1,
+      "publisher_count": 1,
+      "source_count_label": "publikacji",
+      "story_id": "s-acb1203b68e31b1c",
+      "is_update": false,
+      "story_timeline": [],
+      "what_changed": [],
+      "link_status": "reachable"
+    },
+    {
+      "title": "Tomasz Fornal najlepszym siatkarzem 2026 roku według World Volleyball",
+      "summary": "Polski siatkarz Tomasz Fornal został oficjalnie uznany najlepszym zawodnikiem 2026 roku w plebiscycie organizowanym przez World Volleyball.",
+      "why_it_matters": "To ważne międzynarodowe wyróżnienie potwierdza wysoka pozycję polskiego sportowca na globalnej scenie siatkarskiej.",
+      "category": "Sport i trening",
+      "topics": [
+        "Tomasz Fornal",
+        "Siatkówka",
+        "World Volleyball",
+        "Nagroda"
+      ],
+      "editorial_score": 8.65,
+      "digest_text": "Polski siatkarz Tomasz Fornal odniósł wielki sukces na arenie międzynarodowej, zostając wybrany najlepszym zawodnikiem 2026 roku w prestiżowym plebiscycie World Volleyball. Informację o tym wyróżnieniu przekazała Polska Agencja Prasowa SA, co spotkało się z dużym uznaniem w środowisku sportowym. Tytuł ten stanowi dowód wybitnej formy zawodnika oraz jego kluczowej roli zarówno w klubie, jak i w reprezentacji Polski. Wyróżnienie przyznane przez World Volleyball podkreśla stabilność wysokiego poziomu prezentowanego przez polskiego siatkarza przez cały rok.",
+      "source": "Polska Agencja Prasowa SA",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZHozZTFQamNlM2ZKNGRMdVpYLWdvdWtJVHBsdnNXTHdEWncwdlo2bUVJMEtBV0xIV0JyYm1LeDhyWWsyTUZzaVJJOVhZY3ZXSE8tNElpalVlSURtN290MnV1UThlSXZDWXJHVnVVbF95WnVGaW54UHNxMEY4Q2QzNnhiOGJXSHJ2SXpQaXF0VVFyTHlJd0tuN0stYXYzVjhu?oc=5",
+      "published_at": "2026-12-27T17:12:00+00:00",
+      "full_text_used": false,
+      "related_sources": [],
+      "fact_review": {
+        "checked": false,
+        "numeric_warning_count": 0,
+        "name_warning_count": 0
+      },
+      "canonical_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZHozZTFQamNlM2ZKNGRMdVpYLWdvdWtJVHBsdnNXTHdEWncwdlo2bUVJMEtBV0xIV0JyYm1LeDhyWWsyTUZzaVJJOVhZY3ZXSE8tNElpalVlSURtN290MnV1UThlSXZDWXJHVnVVbF95WnVGaW54UHNxMEY4Q2QzNnhiOGJXSHJ2SXpQaXF0VVFyTHlJd0tuN0stYXYzVjhu?oc=5",
+      "source_count": 1,
+      "publisher_count": 0,
+      "source_count_label": "publikacji",
+      "story_id": "s-cd6d1ddd8f5824ea",
+      "is_update": false,
+      "story_timeline": [],
+      "what_changed": [],
+      "link_status": "reachable"
+    },
+    {
+      "title": "Rynek pracy 2027: rok kompetencji, weryfikacji AI i selektywnych podwyżek",
+      "summary": "Rok 2027 na rynku pracy upłynie pod znakiem kładzenia nacisku na realne kompetencje, weryfikację wpływu sztucznej inteligencji oraz bardzo selektywne podejście do podwyżek wynagrodzeń. Zmiany te wymuszą na pracownikach ciągłe dostosowywanie swoich umiejętności do dynamicznie zmieniającego się otoczenia technologicznego.",
+      "why_it_matters": "Wskazuje kluczowe trendy i wyzwania, z jakimi mierzyć się będą pracownicy oraz pracodawcy w najbliższej przyszłości.",
+      "category": "AI i technologia",
+      "topics": [
+        "Rynek pracy",
+        "2027",
+        "Sztuczna inteligencja",
+        "Kompetencje"
+      ],
+      "editorial_score": 8.65,
+      "digest_text": "Rynek pracy w 2027 roku przyniesie istotne przeobrażenia związane z rosnącą rolą sztucznej inteligencji oraz potrzebą ścisłej weryfikacji posiadanych kompetencji. Zamiast ogólnego wzrostu płac pracodawcy będą stosować selektywne podwyżki, nagradzając osoby o unikalnych i najbardziej poszukiwanych umiejętnościach. Ograniczony zasób pełnego tekstu artykułu pozwala wskazać jedynie ogólne kierunki zmian, skupiające się na adaptacji pracowników do nowych realiów technologicznych oraz ostrożnej polityce finansowej firm.",
+      "source": "eGospodarka.pl",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYVUtWU9ycU9USTBSc3hSNXFMbDJhclIzQndKVjduWUNjWUkyb2ltbi1YVGplLVlidkJWa3lGbkgxSlJDdWZ5b3JqSVNFLWdkb00zNWNKS3E2REEyclpvdmVYZlBERHlFNXhVUHh3WTI3bFFWQ3pDNEloSDhKUnhSU1p5dmpLVXBQcnZ3dllpaTVWbV9RbkV2MnZCWkNIR2hENnA4QzdmcksxYmtfMk9PUWp0dkZqdXZQ?oc=5",
+      "published_at": "2026-12-26T23:04:00+00:00",
+      "full_text_used": false,
+      "related_sources": [],
+      "fact_review": {
+        "checked": false,
+        "numeric_warning_count": 0,
+        "name_warning_count": 0
+      },
+      "canonical_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYVUtWU9ycU9USTBSc3hSNXFMbDJhclIzQndKVjduWUNjWUkyb2ltbi1YVGplLVlidkJWa3lGbkgxSlJDdWZ5b3JqSVNFLWdkb00zNWNKS3E2REEyclpvdmVYZlBERHlFNXhVUHh3WTI3bFFWQ3pDNEloSDhKUnhSU1p5dmpLVXBQcnZ3dllpaTVWbV9RbkV2MnZCWkNIR2hENnA4QzdmcksxYmtfMk9PUWp0dkZqdXZQ?oc=5",
+      "source_count": 1,
+      "publisher_count": 0,
+      "source_count_label": "publikacji",
+      "story_id": "s-0fe1bc562bdc48c2",
+      "is_update": false,
+      "story_timeline": [],
+      "what_changed": [],
+      "link_status": "reachable"
+    },
+    {
+      "title": "Perspektywy dla portfeli Polaków: rok 2027 a nadchodzący sprawdzian w 2029 roku",
+      "summary": "Rok 2027 może przynieść pozorne uspokojenie sytuacji finansowej, jednak prawdziwy sprawdzian dla portfeli Polaków nadejdzie w 2029 roku. Warto już teraz brać pod uwagę długoterminowe perspektywy gospodarcze przy planowaniu domowych budżetów.",
+      "why_it_matters": "Ostrzega przed zbyt wczesnym optymizmem finansowym i zwraca uwagę na odleglejsze wyzwania ekonomiczne dla gospodarstw domowych.",
+      "category": "Finanse i inwestowanie",
+      "topics": [
+        "Finanse osobiste",
+        "Gospodarka",
+        "Polska",
+        "Portfele"
+      ],
+      "editorial_score": 8.65,
+      "digest_text": "Sytuacja ekonomiczna w 2027 roku może sprzyjać poczuciu stabilizacji, co zdaniem analityków łatwo może uśpić czujność konsumentów. Prawdziwym wyzwaniem dla portfeli Polaków okaże się jednak rok 2029, który przyniesie poważniejszy sprawdzian kondycji finansowej. Z uwagi na szczątkowy charakter dostępnego tekstu źródłowego, szczegółowe mechanizmy i przyczyny przyszłych wahań gospodarczych pozostają na tym etapie nieopisane, lecz sam sygnał ostrzegawczy skłania do większej rozwagi w planowaniu finansów osobistych.",
+      "source": "Business Insider Polska",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY0pRT2tLaFIyM0tIbHhlc3g1YjFkNi00by04b1VUZlRKeWlXLTBaQTJMbXJsaWdPcE56NGVLbmVFRzFHNmVjcWl3dFhLbFpucHlXRXZiRlZoWkx0c3pocWhBWE9EeG1McF9kcU1TUjNLSURMOXlVYzZtLTNtRDFkQW5xTmZCYW9aTnFoWmhOaGtjUWdud0h5SFJxdnZoenRja1hEMnpWX29NNjZCWVRpbEROWC14M25oeGFjUA?oc=5",
+      "published_at": "2026-12-27T11:27:27+00:00",
+      "full_text_used": false,
+      "related_sources": [],
+      "fact_review": {
+        "checked": false,
+        "numeric_warning_count": 0,
+        "name_warning_count": 0
+      },
+      "canonical_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY0pRT2tLaFIyM0tIbHhlc3g1YjFkNi00by04b1VUZlRKeWlXLTBaQTJMbXJsaWdPcE56NGVLbmVFRzFHNmVjcWl3dFhLbFpucHlXRXZiRlZoWkx0c3pocWhBWE9EeG1McF9kcU1TUjNLSURMOXlVYzZtLTNtRDFkQW5xTmZCYW9aTnFoWmhOaGtjUWdud0h5SFJxdnZoenRja1hEMnpWX29NNjZCWVRpbEROWC14M25oeGFjUA?oc=5",
+      "source_count": 1,
+      "publisher_count": 0,
+      "source_count_label": "publikacji",
+      "story_id": "s-c2b7758b33ba1459",
+      "is_update": false,
+      "story_timeline": [],
+      "what_changed": [],
+      "link_status": "reachable"
+    },
+    {
+      "title": "Historyczny paryski dom towarowy BHV zamyka się po 170 latach działalności",
+      "summary": "Słynny paryski dom towarowy BHV Marais kończy działalność po 170 latach obecności na rynku. Decyzja o zamknięciu zapadła w wyniku niepowodzenia planów ratunkowych i braku ofert przejęcia spełniających wymagane warunki.",
+      "why_it_matters": "To symboliczny koniec ważnego punktu na handlowej mapie Paryża, który przez dziesięciolecia służył mieszkańcom.",
+      "category": "Świat i geopolityka",
+      "topics": [
+        "Paryż",
+        "BHV",
+        "Handel detaliczny",
+        "Historia"
+      ],
+      "editorial_score": 8.65,
+      "digest_text": "Jeden z najbardziej znanych paryskich domów towarowych, BHV Marais, zamyka swoje drzwi na stałe. Flagowa placówka, słynąca z oferowania niezwykle szerokiego asortymentu od artykułów luksusowych po praktyczne akcesoria kuchenne, zakończyła działalność w niedzielę wieczorem. W tym samym czasie zamknięto jej podmiejską filię w Le Chesnay-Rocquencourt. Pozostałe sklepy regionalne, prowadzone przez innego operatora, pozostają otwarte. \n\nHistoria przedsiębiorstwa sięga 1856 roku, kiedy to Bazar de l'Hôtel de Ville został założony przez Xaviera Ruela. Początkowo specjalizujący się w narzędziach i artykułach metalowych sklep z czasem poszerzył ofertę o odzież, meble, oświetlenie oraz artykuły papiernicze. Przez lata firma pozostawała w rękach rodziny założyciela, a w 1991 roku została przejęta przez grupy Galeries Lafayette, by w 2023 roku trafić do spółki Société des Grands Magasins. W ostatnich latach placówka zmagała się z problemami finansowymi, kontrowersjami wokół partnerstwa z chińską marką Shein oraz trudnościami z płynnością finansową. Choć w listopadzie spółka trafiła w stan postępowania restrukturyzacyjnego, żadna z potencjalnych ofert przejęcia nie spełniła niezbędnych warunków, co doprowadziło do ostatecznego zamknięcia historycznego miejsca.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-27T16:09:39+00:00",
+      "full_text_used": true,
+      "related_sources": [],
+      "fact_review": {
+        "checked": false,
+        "numeric_warning_count": 0,
+        "name_warning_count": 0
+      },
+      "canonical_url": "https://bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+      "source_count": 1,
+      "publisher_count": 1,
+      "source_count_label": "publikacji",
+      "story_id": "s-12af7db0a28874e6",
+      "is_update": false,
+      "story_timeline": [],
+      "what_changed": [],
+      "link_status": "reachable"
+    },
+    {
+      "title": "Zdjęcie Dnia NASA: Rój meteorów z rodu Geminidów nad Wodospadem Mangyu",
+      "summary": "NASA zaprezentowała w ramach projektu Astronomy Picture of the Day fotografię przedstawiającą meteory z rodu Geminidów nad wodospadem Mangyu. Obrazom towarzyszą tradycyjnie profesjonalne wyjaśnienia astronomiczne.",
+      "why_it_matters": "Publikacja pozwala miłośnikom astronomii podziwiać spektakularne zjawiska kosmiczne uwiecznione w niezwykłych sceneriach ziemskich.",
+      "category": "Kosmos",
+      "topics": [
+        "NASA",
+        "Geminidy",
+        "Astronomia",
+        "Zdjęcie dnia"
+      ],
+      "editorial_score": 8.65,
+      "digest_text": "Projekt NASA o nazwie Astronomy Picture of the Day regularnie przybliża entuzjastom kosmosu fascynujące zakątki wszechświata. Każdego dnia publikowana jest inna fotografia związana z astronomią, której towarzyszy zwięzły opis przygotowany przez profesjonalnego astronoma. Najnowsza odsłona prezentuje spektakularny widok meteorów z rodu Geminidów przelatujących nad Wodospadem Mangyu. Inicjatywa ta od lat służy popularyzacji wiedzy o wszechświecie oraz prezentacji niezwykłych zjawisk na niebie w połączeniu z malowniczymi krajobrazami Ziemi.",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+      "published_at": "2026-12-27T05:05:00+00:00",
+      "full_text_used": false,
+      "related_sources": [],
+      "fact_review": {
+        "checked": false,
+        "numeric_warning_count": 0,
+        "name_warning_count": 0
+      },
+      "canonical_url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall",
+      "source_count": 1,
+      "publisher_count": 1,
+      "source_count_label": "publikacji",
+      "story_id": "s-ac53e5deb0ed2bcc",
+      "is_update": false,
+      "story_timeline": [],
+      "what_changed": [],
+      "link_status": "reachable"
+    },
+    {
+      "title": "Samsung Display pracuje nad ekranami QD-OLED o odświeżaniu do 1100 Hz",
+      "summary": "Samsung Display rozwija technologię ekranów QD-OLED dla monitorów. Mają one oferować odświeżanie sięgające nawet 1100 Hz oraz rozdzielczość do 5K.",
+      "why_it_matters": "To zapowiedź technologicznego przełomu w dziedzinie monitorów i parametrów wyświetlania obrazu.",
+      "category": "AI i technologia",
+      "topics": [
+        "Samsung",
+        "Monitory",
+        "QD-OLED",
+        "Technologia"
+      ],
+      "editorial_score": 8.6,
+      "digest_text": "Samsung Display prowadzi prace nad nowymi ekranami w technologii QD-OLED, które są przeznaczone dla monitorów komputerowych. Według zapowiedzi rozwiązania te mają charakteryzować się ekstremalnymi parametrami. Mowa o odświeżaniu sięgającym nawet 1100 Hz oraz rozdzielczości dochodzącej do 5K. Takie wartości oznaczają istotny krok naprzód w rozwoju wyświetlaczy i mogą wyznaczyć zupełnie nowe standardy na rynku.",
+      "source": "PurePC",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5fcGNiMkxZUXNjbnM2QUI4YWNVX0RTTjJSeHRkTFg5cFJoc1FVdXVFbW9nS3VQTTFNNmFkQXV5bUd6VTFzY3RCQXFHQm1BbV93Q0pOTXQwcjBNUFRUZTF3V3E3NkRVSk1meEt5X0xXZw?oc=5",
+      "published_at": "2026-12-27T14:30:00+00:00",
+      "full_text_used": false,
+      "related_sources": [],
+      "fact_review": {
+        "checked": false,
+        "numeric_warning_count": 0,
+        "name_warning_count": 0
+      },
+      "canonical_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5fcGNiMkxZUXNjbnM2QUI4YWNVX0RTTjJSeHRkTFg5cFJoc1FVdXVFbW9nS3VQTTFNNmFkQXV5bUd6VTFzY3RCQXFHQm1BbV93Q0pOTXQwcjBNUFRUZTF3V3E3NkRVSk1meEt5X0xXZw?oc=5",
+      "source_count": 1,
+      "publisher_count": 0,
+      "source_count_label": "publikacji",
+      "story_id": "s-ea7f7fce66eeb799",
+      "is_update": false,
+      "story_timeline": [],
+      "what_changed": [],
+      "link_status": "reachable"
+    },
+    {
+      "title": "Aplikacje pomagające ograniczyć bezmyślne przeglądanie smartfona",
+      "summary": "Zjawisko doomscrolling negatywnie wpływa na zdrowie psychiczne i koncentrację. Istnieją jednak aplikacje oferujące pożyteczne alternatywy dla mediów społecznościowych.",
+      "why_it_matters": "Wskazuje konkretne narzędzia cyfrowe, które pomagają odzyskać kontrolę nad czasem spędzanym przed ekranem.",
+      "category": "AI i technologia",
+      "topics": [
+        "Doomscrolling",
+        "Aplikacje",
+        "Zdrowie psychiczne",
+        "Technologia"
+      ],
+      "editorial_score": 8.6,
+      "digest_text": "Nadmierne i bezmyślne przeglądanie treści w telefonie, znane jako doomscrolling, stało się powszechnym problemem dotykającym wielu użytkowników. Badania wskazują, że zjawisko to negatywnie wpływa na zdrowie psychiczne, powoduje zmęczenie mózgu, obniża zdolność koncentracji oraz pogarsza jakość snu. Choć tradycyjne metody, takie jak czytanie książek czy spacery, są skutecznymi sposobami na oderwanie się od ekranu, z pomocą przychodzą również konkretne aplikacje mobilne.\n\nWśród ciekawych propozycji wyróżnia się kilka zróżnicowanych narzędzi. Aplikacja Kinnu oferuje interaktywne lekcje z zakresu nauki, historii czy technologii, natomiast Nerdish zapewnia krótkie artykuły do czytania i słuchania. Z kolei Finch skupia się na budowaniu zdrowych nawyków poprzez opiekę nad wirtualnym zwierzakiem, a Libby umożliwia bezpłatne wypożyczanie e-booków i audiobooków z lokalnych bibliotek. Dla osób szukających kreatywnych ujść przygotowano aplikację Dudel Draw, a Radio Garden pozwala na odsłuchiwanie tysięcy stacji radiowych z całego świata.\n\nDostępne są także programy wspierające rozwój konkretnych umiejętności, takie jak Elevate do treningu poznawczego, Vocabulary do nauki nowych słów, Seterra do testowania wiedzy geograficznej oraz Drops ułatwiające przyspieszanie nauki języków obcych. Korzystanie z tych alternatyw pozwala przekształcić nawyk bezcelowego scrollowania w pożyteczną i angażującą aktywność.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
+      "published_at": "2026-12-27T22:00:00+00:00",
+      "full_text_used": true,
+      "related_sources": [],
+      "fact_review": {
+        "checked": false,
+        "numeric_warning_count": 0,
+        "name_warning_count": 0
+      },
+      "canonical_url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling",
+      "source_count": 1,
+      "publisher_count": 1,
+      "source_count_label": "publikacji",
+      "story_id": "s-aa29e6230b60c93f",
+      "is_update": false,
+      "story_timeline": [],
+      "what_changed": [],
+      "link_status": "reachable"
+    }
+  ],
+  "stats": {
+    "candidates": 87,
+    "ranked": 30,
+    "published": 20
+  }
+}
