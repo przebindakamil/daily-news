@@ -1,0 +1,786 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-30T12:45:07.513387+00:00",
+  "coverage_start": "2026-12-28T23:00:00+00:00",
+  "coverage_end": "2026-12-29T23:00:00+00:00",
+  "top_of_day": [
+    {
+      "title": "Donald Tusk: Dron, który spadł w Polsce, był rosyjski, a dowody zostaną wysłane na Kreml",
+      "summary": "Premier Donald Tusk potwierdził, że obiekt, który spadł na terytorium Polski, był rosyjskim dronem. Zapowiedział również przesłanie zebranych dowodów bezpośrednio na Kreml.",
+      "why_it_matters": "Sprawa naruszenia polskiej przestrzeni powietrznej przez rosyjski sprzęt wojskowy ma kluczowe znaczenie dla bezpieczeństwa kraju i relacji międzynarodowych.",
+      "category": "Polska",
+      "topics": [
+        "Polska",
+        "Rosja",
+        "dron",
+        "bezpieczeństwo"
+      ],
+      "editorial_score": 10.45,
+      "digest_text": "Premier Donald Tusk poinformował o oficjalnym potwierdzeniu, że dron, który spadł w Polsce, pochodził z Rosji. Szef polskiego rządu zapowiedział, że zgromadzone dowody w tej sprawie zostaną wysłane na Kreml. Wydarzenie to wpisuje się w szerszy kontekst napięć związanych z bezpieczeństwem w regionie oraz incydentami naruszania przestrzeni powietrznej przez stronę rosyjską.",
+      "source": "Polska Agencja Prasowa SA",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQ0g4amE4aGtieEFnaVBSTkFvdloxMUs1b2tyNm1pUEZxc1NQeHhza2ZEZHlqZlR5TGN1cnpQZHdENXprQ05xeXJZN0NvQmo3aWtyVUlyaWtjRm92NFcxSXpuVFNrWFlLOGsxY0kzUHRWUWtpYjRoa0hHbHZLN014bmtjRFZvYXVlQUxNdDFWbjJUMGNXQWk5TFBuOWliS2VpTmpMM2tydlJ0VUZibl9scHFKSGZoQQ?oc=5",
+      "published_at": "2026-12-29T11:35:00+00:00",
+      "full_text_used": false,
+      "related_sources": [],
+      "fact_review": {
+        "checked": false,
+        "numeric_warning_count": 0,
+        "name_warning_count": 0
+      },
+      "canonical_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQ0g4amE4aGtieEFnaVBSTkFvdloxMUs1b2tyNm1pUEZxc1NQeHhza2ZEZHlqZlR5TGN1cnpQZHdENXprQ05xeXJZN0NvQmo3aWtyVUlyaWtjRm92NFcxSXpuVFNrWFlLOGsxY0kzUHRWUWtpYjRoa0hHbHZLN014bmtjRFZvYXVlQUxNdDFWbjJUMGNXQWk5TFBuOWliS2VpTmpMM2tydlJ0VUZibl9scHFKSGZoQQ?oc=5",
+      "source_count": 1,
+      "publisher_count": 0,
+      "source_count_label": "publikacji",
+      "story_id": "s-9459379a80791248",
+      "is_update": false,
+      "story_timeline": [],
+      "what_changed": [],
+      "link_status": "reachable"
+    },
+    {
+      "title": "Władimir Putin przeprosił Finlandię za naruszenie przestrzeni powietrznej, wskazując na awarię techniczną",
+      "summary": "Prezydent Rosji Władimir Putin wykonał rzadki gest, kontaktując się z prezydentem Finlandii Alexandrem Stubbem i wyrażając ubolewanie z powodu wlotu rosyjskiego pocisku manewrującego. Jako przyczynę wskazano usterkę techniczną, choć pojawiają się również inne możliwe wyjaśnienia.",
+      "why_it_matters": "Bezpośredni kontakt przywódcy Rosji z głową państwa należącego do NATO w celu wyjaśnienia incydentu z pociskiem jest sytuacją niezwykle rzadką.",
+      "category": "Świat i geopolityka",
+      "topics": [
+        "Rosja",
+        "Finlandia",
+        "NATO",
+        "przestrzeń powietrzna"
+      ],
+      "editorial_score": 10.25,
+      "digest_text": "Władimir Putin zdecydował się na niezwykle rzadki krok, zbliżający się do formy przeprosin skierowanych do lidera państwa należącego do NATO. Rosyjski prezydent zadzwonił do prezydenta Finlandii Alexandra Stubba, aby przyznać, że rosyjski pocisk manewrujący wleciał w fińską przestrzeń powietrzną. W rozmowie wyraził ubolewanie z powodu tego incydentu, zrzucając winę na awarię techniczną. Mimo oficjalnego tłumaczenia strony rosyjskiej, analizowane są również inne możliwe wyjaśnienia tej sytuacji.",
+      "source": "World news | The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
+      "published_at": "2026-12-29T12:08:45+00:00",
+      "full_text_used": false,
+      "related_sources": [],
+      "fact_review": {
+        "checked": false,
+        "numeric_warning_count": 0,
+        "name_warning_count": 0
+      },
+      "canonical_url": "https://theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
+      "source_count": 1,
+      "publisher_count": 1,
+      "source_count_label": "publikacji",
+      "story_id": "s-706ffd4f82a4f5df",
+      "is_update": false,
+      "story_timeline": [],
+      "what_changed": [],
+      "link_status": "reachable"
+    },
+    {
+      "title": "Astronauci przywrócili pełną sprawność stacji kosmicznej ISS",
+      "summary": "Amerykański astronauta Anil Menon i kanadyjski Joshua Kutryk zakończyli trzeci i ostatni spacer kosmiczny. Ostatnia misja pozwoliła na pełne przywrócenie funkcji zewnętrznego systemu chłodzenia ISS.",
+      "why_it_matters": "Naprawa zewnętrznego układu chłodzenia była kluczowa dla utrzymania prawidłowych temperatur i dalszego bezpiecznego funkcjonowania Międzynarodowej Stacji Kosmicznej.",
+      "category": "Kosmos",
+      "topics": [
+        "ISS",
+        "NASA",
+        "Kanadyjska Agencja Kosmiczna",
+        "spacewalk"
+      ],
+      "editorial_score": 10.05,
+      "digest_text": "Amerykańska agencja kosmiczna NASA oraz Kanadyjska Agencja Kosmiczna poinformowały o zakończeniu prac konserwacyjnych na Międzynarodowej Stacji Kosmicznej. Trzeci i zarazem ostatni spacer kosmiczny, przeprowadzony przez astronautów Anila Menona i Joshuę Kutryka, trwał dokładnie sześć godzin i dwadzieścia siedem minut. Głównym celem tej skomplikowanej misji na zewnątrz stacji było ukończenie instalacji zapasowego modułu pompy oraz podłączenie czterech przewodów płynowych. Działania te miały na celu ostateczne rozwiązanie problemów z jednym z dwóch zewnętrznych obiegów chłodzenia ISS. Wspomniany system odgrywa kluczową rolę w regulacji temperatur oraz utrzymaniu prawidłowego działania kluczowych systemów stacji kosmicznej.",
+      "source": "World news | The Guardian",
+      "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
+      "published_at": "2026-12-29T21:03:34+00:00",
+      "full_text_used": false,
+      "related_sources": [
+        {
+          "source": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSjF1Sm5BVGJMcGR4cHZjYlh0S3ZPaVFVZmtnN2RjTldXOHkwR0FyODZlVEVNX3dTMHFtRjVQQ3pXazBzS3l0S0VsX0U1a29qTENib2xDWnRZc2lXWUZDOVBTUFhZbnVUVEVlRkk0TGdHUGcwM2RheG1tMWhGejFQbXRLQ0x3NVFGd19aZ044RDRVbEVGWFl3Yg?oc=5"
+        }
+      ],
+      "fact_review": {
+        "checked": false,
+        "numeric_warning_count": 0,
+        "name_warning_count": 0
+      },
+      "canonical_url": "https://theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
+      "source_count": 2,
+      "publisher_count": 1,
+      "source_count_label": "publikacji",
+      "story_id": "s-f63c8423e91ebe93",
+      "is_update": false,
+      "story_timeline": [],
+      "what_changed": [],
+      "link_status": "reachable"
+    }
+  ],
+  "top_stories": [
+    {
+      "title": "Donald Tusk: Dron, który spadł w Polsce, był rosyjski, a dowody zostaną wysłane na Kreml",
+      "summary": "Premier Donald Tusk potwierdził, że obiekt, który spadł na terytorium Polski, był rosyjskim dronem. Zapowiedział również przesłanie zebranych dowodów bezpośrednio na Kreml.",
+      "why_it_matters": "Sprawa naruszenia polskiej przestrzeni powietrznej przez rosyjski sprzęt wojskowy ma kluczowe znaczenie dla bezpieczeństwa kraju i relacji międzynarodowych.",
+      "category": "Polska",
+      "topics": [
+        "Polska",
+        "Rosja",
+        "dron",
+        "bezpieczeństwo"
+      ],
+      "editorial_score": 10.45,
+      "digest_text": "Premier Donald Tusk poinformował o oficjalnym potwierdzeniu, że dron, który spadł w Polsce, pochodził z Rosji. Szef polskiego rządu zapowiedział, że zgromadzone dowody w tej sprawie zostaną wysłane na Kreml. Wydarzenie to wpisuje się w szerszy kontekst napięć związanych z bezpieczeństwem w regionie oraz incydentami naruszania przestrzeni powietrznej przez stronę rosyjską.",
+      "source": "Polska Agencja Prasowa SA",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQ0g4amE4aGtieEFnaVBSTkFvdloxMUs1b2tyNm1pUEZxc1NQeHhza2ZEZHlqZlR5TGN1cnpQZHdENXprQ05xeXJZN0NvQmo3aWtyVUlyaWtjRm92NFcxSXpuVFNrWFlLOGsxY0kzUHRWUWtpYjRoa0hHbHZLN014bmtjRFZvYXVlQUxNdDFWbjJUMGNXQWk5TFBuOWliS2VpTmpMM2tydlJ0VUZibl9scHFKSGZoQQ?oc=5",
+      "published_at": "2026-12-29T11:35:00+00:00",
+      "full_text_used": false,
+      "related_sources": [],
+      "fact_review": {
+        "checked": false,
+        "numeric_warning_count": 0,
+        "name_warning_count": 0
+      },
+      "canonical_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQ0g4amE4aGtieEFnaVBSTkFvdloxMUs1b2tyNm1pUEZxc1NQeHhza2ZEZHlqZlR5TGN1cnpQZHdENXprQ05xeXJZN0NvQmo3aWtyVUlyaWtjRm92NFcxSXpuVFNrWFlLOGsxY0kzUHRWUWtpYjRoa0hHbHZLN014bmtjRFZvYXVlQUxNdDFWbjJUMGNXQWk5TFBuOWliS2VpTmpMM2tydlJ0VUZibl9scHFKSGZoQQ?oc=5",
+      "source_count": 1,
+      "publisher_count": 0,
+      "source_count_label": "publikacji",
+      "story_id": "s-9459379a80791248",
+      "is_update": false,
+      "story_timeline": [],
+      "what_changed": [],
+      "link_status": "reachable"
+    },
+    {
+      "title": "Władimir Putin przeprosił Finlandię za naruszenie przestrzeni powietrznej, wskazując na awarię techniczną",
+      "summary": "Prezydent Rosji Władimir Putin wykonał rzadki gest, kontaktując się z prezydentem Finlandii Alexandrem Stubbem i wyrażając ubolewanie z powodu wlotu rosyjskiego pocisku manewrującego. Jako przyczynę wskazano usterkę techniczną, choć pojawiają się również inne możliwe wyjaśnienia.",
+      "why_it_matters": "Bezpośredni kontakt przywódcy Rosji z głową państwa należącego do NATO w celu wyjaśnienia incydentu z pociskiem jest sytuacją niezwykle rzadką.",
+      "category": "Świat i geopolityka",
+      "topics": [
+        "Rosja",
+        "Finlandia",
+        "NATO",
+        "przestrzeń powietrzna"
+      ],
+      "editorial_score": 10.25,
+      "digest_text": "Władimir Putin zdecydował się na niezwykle rzadki krok, zbliżający się do formy przeprosin skierowanych do lidera państwa należącego do NATO. Rosyjski prezydent zadzwonił do prezydenta Finlandii Alexandra Stubba, aby przyznać, że rosyjski pocisk manewrujący wleciał w fińską przestrzeń powietrzną. W rozmowie wyraził ubolewanie z powodu tego incydentu, zrzucając winę na awarię techniczną. Mimo oficjalnego tłumaczenia strony rosyjskiej, analizowane są również inne możliwe wyjaśnienia tej sytuacji.",
+      "source": "World news | The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
+      "published_at": "2026-12-29T12:08:45+00:00",
+      "full_text_used": false,
+      "related_sources": [],
+      "fact_review": {
+        "checked": false,
+        "numeric_warning_count": 0,
+        "name_warning_count": 0
+      },
+      "canonical_url": "https://theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
+      "source_count": 1,
+      "publisher_count": 1,
+      "source_count_label": "publikacji",
+      "story_id": "s-706ffd4f82a4f5df",
+      "is_update": false,
+      "story_timeline": [],
+      "what_changed": [],
+      "link_status": "reachable"
+    },
+    {
+      "title": "Astronauci przywrócili pełną sprawność stacji kosmicznej ISS",
+      "summary": "Amerykański astronauta Anil Menon i kanadyjski Joshua Kutryk zakończyli trzeci i ostatni spacer kosmiczny. Ostatnia misja pozwoliła na pełne przywrócenie funkcji zewnętrznego systemu chłodzenia ISS.",
+      "why_it_matters": "Naprawa zewnętrznego układu chłodzenia była kluczowa dla utrzymania prawidłowych temperatur i dalszego bezpiecznego funkcjonowania Międzynarodowej Stacji Kosmicznej.",
+      "category": "Kosmos",
+      "topics": [
+        "ISS",
+        "NASA",
+        "Kanadyjska Agencja Kosmiczna",
+        "spacewalk"
+      ],
+      "editorial_score": 10.05,
+      "digest_text": "Amerykańska agencja kosmiczna NASA oraz Kanadyjska Agencja Kosmiczna poinformowały o zakończeniu prac konserwacyjnych na Międzynarodowej Stacji Kosmicznej. Trzeci i zarazem ostatni spacer kosmiczny, przeprowadzony przez astronautów Anila Menona i Joshuę Kutryka, trwał dokładnie sześć godzin i dwadzieścia siedem minut. Głównym celem tej skomplikowanej misji na zewnątrz stacji było ukończenie instalacji zapasowego modułu pompy oraz podłączenie czterech przewodów płynowych. Działania te miały na celu ostateczne rozwiązanie problemów z jednym z dwóch zewnętrznych obiegów chłodzenia ISS. Wspomniany system odgrywa kluczową rolę w regulacji temperatur oraz utrzymaniu prawidłowego działania kluczowych systemów stacji kosmicznej.",
+      "source": "World news | The Guardian",
+      "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
+      "published_at": "2026-12-29T21:03:34+00:00",
+      "full_text_used": false,
+      "related_sources": [
+        {
+          "source": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSjF1Sm5BVGJMcGR4cHZjYlh0S3ZPaVFVZmtnN2RjTldXOHkwR0FyODZlVEVNX3dTMHFtRjVQQ3pXazBzS3l0S0VsX0U1a29qTENib2xDWnRZc2lXWUZDOVBTUFhZbnVUVEVlRkk0TGdHUGcwM2RheG1tMWhGejFQbXRLQ0x3NVFGd19aZ044RDRVbEVGWFl3Yg?oc=5"
+        }
+      ],
+      "fact_review": {
+        "checked": false,
+        "numeric_warning_count": 0,
+        "name_warning_count": 0
+      },
+      "canonical_url": "https://theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
+      "source_count": 2,
+      "publisher_count": 1,
+      "source_count_label": "publikacji",
+      "story_id": "s-f63c8423e91ebe93",
+      "is_update": false,
+      "story_timeline": [],
+      "what_changed": [],
+      "link_status": "reachable"
+    },
+    {
+      "title": "Szef XPeng zakłada, że roboty humanoidalne przyniosą większy zysk niż samochody",
+      "summary": "Założyterel i dyrektor generalny XPeng przewiduje, że biznes robotyki humanoidalnej przerośnie zyski z branży motoryzacyjnej w ciągu trzech do czterech lat. Firma planuje masową produkcję robota IRON już w styczniu.",
+      "why_it_matters": "Przeniesienie punktu ciężkości z produkcji aut na zaawansowaną robotykę przez dużą firmę motoryzacyjną może znacząco wpłynąć na globalny rynek sztucznej inteligencji i automatyzacji.",
+      "category": "Biznes i startupy",
+      "topics": [
+        "XPeng",
+        "robotyka humanoidalna",
+        "motoryzacja",
+        "biznes"
+      ],
+      "editorial_score": 9.7,
+      "digest_text": "Chiński producent pojazdów elektrycznych XPeng wiąże ogromne nadzieje z rynkiem robotyki humanoidalnej, który według zapowiedzi założyciela i dyrektora generalnego He Xiaopenga ma w ciągu zaledwie trzech do czterech lat zacząć generować większe zyski niż dotychczasowy biznes samochodowy. Firma od 2018 roku inwestuje w tę dziedzinę, rozwijając maszyny czworożone i dwunożone. Zdaniem szefa XPeng, aż 75 procent technologii wykorzystywanych w autach, takich jak nawigacja, omijanie przeszkód czy systemy autonomicznej jazdy, znajduje zastosowanie w robotach humanoidalnych dzięki dzielonej architekturze fizycznej sztucznej inteligencji. W planach firmy jest rozpoczęcie masowej produkcji robota o nazwie IRON w styczniu, przy czym produkcja ta ma być w pełni zintegrowana sprzętowo i programowo. Początkowo XPeng zamierza skierować ofertę do klientów biznesowych, proponując urządzenia do zadań takich jak witanie gości czy obsługa klientów w sklepach i muzeach. Firma pracuje również nad wsparciem dla trzydziestu do czterdziestu języków, które mają działać bez dostępu do internetu. Szef firmy odniósł się także do obaw związanych z wpływem technologii na rynek pracy, wyrażając przekonanie, że roboty przejmą rutynowe obowiązki, co w perspektywie kilkudziesięciu lat może zmienić model pracy ludzi, choć proces ten będzie wymagał odpowiednich regulacji rządowych.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "published_at": "2026-12-29T20:15:00+00:00",
+      "full_text_used": true,
+      "related_sources": [],
+      "fact_review": {
+        "checked": false,
+        "numeric_warning_count": 0,
+        "name_warning_count": 0
+      },
+      "canonical_url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
+      "source_count": 1,
+      "publisher_count": 1,
+      "source_count_label": "publikacji",
+      "story_id": "s-05ae997afa853400",
+      "is_update": false,
+      "story_timeline": [],
+      "what_changed": [],
+      "link_status": "reachable"
+    },
+    {
+      "title": "Sony wykorzystywało dane użytkowników PlayStation do treningu sztucznej inteligencji",
+      "summary": "Sony zaktualizowało politykę prywatności, umożliwiając wykorzystanie danych graczy do treningu modeli sztucznej inteligencji ze skutkiem wstecznym od września. Użytkownicy zostali poinformowani o zmianach dopiero w grudniu i nie otrzymali jasnego sposobu na rezygnację.",
+      "why_it_matters": "Dotyczy prywatności milionów graczy, których dane osobowe mogły zostać użyte do celów treningowych AI bez ich wyraźnej wiedzy i zgody w odpowiednim czasie.",
+      "category": "AI i technologia",
+      "topics": [
+        "Sony",
+        "PlayStation",
+        "prywatność",
+        "AI"
+      ],
+      "editorial_score": 9.7,
+      "digest_text": "Firma Sony mogła wykorzystywać dane osobowe gromadzone automatycznie z kont PlayStation do treningu swoich systemów sztucznej inteligencji przez kilka ostatnich miesięcy, pomimo poinformowania użytkowników o zmianach dopiero pod koniec grudnia. Zgodnie z powiadomieniem wysłanym do posiadaczy konsol, zaktualizowana polityka prywatności pozwala na używanie informacji osobowych do rozwoju oraz trenowania modeli sztucznej inteligencji i uczenia maszynowego, a zmiany te formalnie weszły w życie już 29 września. Nowa globalna polityka prywatności łączy wcześniejsze, regionalne wersje w jeden dokument obowiązujący we wszystkich usługach PlayStation. Wprowadzone zmiany miały na celu m.in. wyjaśnienie, w jaki sposób dane mogą być wykorzystywane do operowania usługami oraz rozwoju nowych technologii opartych na sztucznej inteligencji. Wśród informacji gromadzonych przez Sony mogą znajdować się imiona, nazwy użytkowników, hasła, adresy e-mail, adresy fizyczne, daty urodzenia oraz dane rozliczeniowe. Archiwalne wersje dokumentu pokazują, że sekcje dotyczące treningu AI zostały dodane potajemnie we wrześniu, a użytkownicy nie otrzymali jasnego sposobu na wyłączenie swoich danych z zestawów treningowych.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "published_at": "2026-12-29T08:57:14-05:00",
+      "full_text_used": true,
+      "related_sources": [],
+      "fact_review": {
+        "checked": false,
+        "numeric_warning_count": 0,
+        "name_warning_count": 0
+      },
+      "canonical_url": "https://theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "source_count": 1,
+      "publisher_count": 1,
+      "source_count_label": "publikacji",
+      "story_id": "s-d418ff94a46038c6",
+      "is_update": false,
+      "story_timeline": [],
+      "what_changed": [],
+      "link_status": "unverified"
+    },
+    {
+      "title": "Ukraina zmierza do rekordowego przyłączenia odnawialnych źródeł energii od prawie pięciu lat",
+      "summary": "Ukraina ma w 2026 roku podłączyć do sieci najwięcej nowych mocy odnawialnych od czasu pełnowymiarowej inwazji Rosji. Nowe projekty wiatrowe i słoneczne mają zasilić odpowiednik prawie 2 milionów domów, co ma pomóc w odbudowie zniszczonej infrastruktury energetycznej.",
+      "why_it_matters": "Pokazuje kluczowy wysiłek kraju objętego wojną w kierunku transformacji energetycznej i zastąpienia zniszczonych przez rosyjskie ataki tradycyjnych źródeł prądu.",
+      "category": "Świat i geopolityka",
+      "topics": [
+        "Ukraina",
+        "energia odnawialna",
+        "fotowoltaika",
+        "energetyka"
+      ],
+      "editorial_score": 9.5,
+      "digest_text": "Ukraina jest na dobrej drodze, aby w 2026 roku przyłączyć do sieci więcej mocy odnawialnych niż w jakimkolwiek roku od rosyjskiej inwazji na pełną skalę, która miała miejsce prawie pięć lat temu. Według danych branżowych kraj ten ma dodać wystarczająco dużo nowych projektów wiatrowych i słonecznych, aby zasilić odpowiednik prawie dwóch milionów ukraińskich domów. Działania te wynikają z wyścigu o zastąpienie infrastruktury energetycznej, która została zniszczona w wyniku rosyjskich uderzeń.",
+      "source": "World news | The Guardian",
+      "url": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
+      "published_at": "2026-12-29T06:00:42+00:00",
+      "full_text_used": false,
+      "related_sources": [],
+      "fact_review": {
+        "checked": false,
+        "numeric_warning_count": 0,
+        "name_warning_count": 0
+      },
+      "canonical_url": "https://theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
+      "source_count": 1,
+      "publisher_count": 1,
+      "source_count_label": "publikacji",
+      "story_id": "s-e2d4eb3fb8f5a701",
+      "is_update": false,
+      "story_timeline": [],
+      "what_changed": [],
+      "link_status": "reachable"
+    },
+    {
+      "title": "Elon Musk, Mark Zuckerberg i Sam Altman wezwani przed Kongres USA na wysłuchanie ws. sztucznej inteligencji",
+      "summary": "Lideri branży technologicznej mają stawić się w lutym przed komisją Izby Reprezentantów. Wydarzenie wpłynęło na spadeknotowań akcji technologicznych na giełdzie.",
+      "why_it_matters": "Przesłuchanie kluczowych liderów technologicznych przez amerykański Kongres może doprowadzić do zaostrzenia regulacji sektora sztucznej inteligencji.",
+      "category": "AI i technologia",
+      "topics": [
+        "Kongres USA",
+        "Sztuczna inteligencja",
+        "Elon Musk",
+        "Sam Altman",
+        "Mark Zuckerberg"
+      ],
+      "editorial_score": 9.35,
+      "digest_text": "Liderzy największych firm technologicznych, w tym Elon Musk, Mark Zuckerberg oraz Sam Altman, zostali wezwani do złożenia zeznań przed Kongresem Stanów Zjednoczonych w sprawie bezpieczeństwa sztucznej inteligencji. Przewodniczący i politycy z Komisji Energii i Handlu wyznaczyli termin posiedzenia na 9 lutego. Informacja o wezwaniu liderów branży technologicznej odbiła się szerokim echem na rynkach finansowych, powodując, że akcje spółek technologicznych osiągnęły najniższe poziomy dla danej sesji giełdowej. Nadchodzące wysłuchanie ma skupić się na kwestiach związanych z bezpieczeństwem rozwijanych technologii oraz potencjalnymi ryzykami płynącymi z gwałtownego rozwoju systemów sztucznej inteligencji.",
+      "source": "South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdlB4ZHhMTVVWcXk5TFJVcW1jVjV5aWZQWmd2QzdTVUpERU52VWxBdkxFbzh5SWVUT2NQZUR0Q3Q4ajRSdWU5dVV3cXo1czliWXZjb3JyT0NMaVRoWEJaZ0Nfb0xXWWtsd2FJNUJnQjVPUEZuNUZ6QXhRNTBrRHJtdXdBUDlUNWljMExxcUtGTHhXelBRQkI2SnJJeU16dE9zeXA4R3hCS3U3dEg5S2Nla0JzUUNKWHE4UDBRZG5ESjJjTl9VNnpRZ9IByAFBVV95cUxPb2p2ekNTTkZmUml0V0Q1NktrUmtOZDdZc1p3RVhmdUd4Q3JubkxXRmRQOHo4QzFHN09YTDJxZzdOQWNaTmRNX0pzZ2dkRzVKMjNQSnJWbjRlTWU3OG5ENVlPTVlGM3ZDSjBsX0dlWlJrUUl0ZGJsdFhxUHBxQl9Hd0cxN3RHSm5IeVFiTDhsY0FmVUQwMFJMbTdhMzk3cDNwZTVVN3R3UmpqM3k5YzdlMFBUY0xjak5WRWZZbHhSQnhJOEpBdjNTbQ?oc=5",
+      "published_at": "2026-12-29T22:00:04+00:00",
+      "full_text_used": false,
+      "related_sources": [],
+      "fact_review": {
+        "checked": false,
+        "numeric_warning_count": 0,
+        "name_warning_count": 0
+      },
+      "canonical_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdlB4ZHhMTVVWcXk5TFJVcW1jVjV5aWZQWmd2QzdTVUpERU52VWxBdkxFbzh5SWVUT2NQZUR0Q3Q4ajRSdWU5dVV3cXo1czliWXZjb3JyT0NMaVRoWEJaZ0Nfb0xXWWtsd2FJNUJnQjVPUEZuNUZ6QXhRNTBrRHJtdXdBUDlUNWljMExxcUtGTHhXelBRQkI2SnJJeU16dE9zeXA4R3hCS3U3dEg5S2Nla0JzUUNKWHE4UDBRZG5ESjJjTl9VNnpRZ9IByAFBVV95cUxPb2p2ekNTTkZmUml0V0Q1NktrUmtOZDdZc1p3RVhmdUd4Q3JubkxXRmRQOHo4QzFHN09YTDJxZzdOQWNaTmRNX0pzZ2dkRzVKMjNQSnJWbjRlTWU3OG5ENVlPTVlGM3ZDSjBsX0dlWlJrUUl0ZGJsdFhxUHBxQl9Hd0cxN3RHSm5IeVFiTDhsY0FmVUQwMFJMbTdhMzk3cDNwZTVVN3R3UmpqM3k5YzdlMFBUY0xjak5WRWZZbHhSQnhJOEpBdjNTbQ?oc=5",
+      "source_count": 1,
+      "publisher_count": 0,
+      "source_count_label": "publikacji",
+      "story_id": "s-19df4e0f8d276af5",
+      "is_update": false,
+      "story_timeline": [],
+      "what_changed": [],
+      "link_status": "reachable"
+    },
+    {
+      "title": "Demokraci zapowiadają rezolucję w sprawie uprawnień wojennych po amerykańskich atakach na Kubę",
+      "summary": "Czołowi politycy Partii Demokratycznej twierdzą, że administracja Donalda Trumpa nie przedstawiła wystarczających dowodów na zagrożenie ze strony Kuby. Zapowiadają użycie uprawnień kongresowych do zablokowania dalszych działań militarnych.",
+      "why_it_matters": "Konflikt między administracją prezydenta a Kongresem o kompetencje wojenne może ograniczyć zdolność USA do prowadzenia operacji wojskowych bez zgody parlamentu.",
+      "category": "Świat i geopolityka",
+      "topics": [
+        "USA",
+        "Kuba",
+        "Demokraci",
+        "Kongres"
+      ],
+      "editorial_score": 9.25,
+      "digest_text": "Demokraci w amerykańskim Kongresie wyrazili głębokie niezadowolenie z powodu niedawnych precyzyjnych uderzeń wojskowych USA w porcie w Hawanie na Kubie. Prezydent Donald Trump argumentował, że ataki miały na celu zniszczenie kubańskich dronów i pocisków rakietowych stanowiących zagrożenie dla bezpieczeństwa Stanów Zjednoczonych, oskarżając Kubę o potajemne budowanie zaawansowanego programu zbrojeniowego. Jednak po odprawie przeprowadzonej przez administrację, liderzy Partii Demokratycznej uzyskane informacje uznali za niewystarczające. Zapowiedzieli oni wniesienie w kolejnym tygodniu rezolucji w sprawie uprawnień wojennych, która ma na celu zakazanie dalszych działań wojennych przeciwko wyspie, a także zagrozili użyciem kontroli nad finansowaniem wojska i uprawnień do wymuszania zeznań. Spór na linii administracja a parlament dotyczy również kwestii tego, czy Kongres został odpowiednio poinformowany przed przeprowadzeniem operacji. Podczas gdy urzędnicy administracji twierdzili, że powiadomili kluczowych liderów przed atakiem, wielu prawodawców dowiedziało się o wszystkim już po fakcie. Niektórzy republikanie również wyrazili potrzebę uzyskania dodatkowych wyjaśnień na temat konieczności przeprowadzenia tych uderzeń i braku wcześniejszego wniosku o autoryzację użycia siły militarnej, podczas gdy inni członkowie partii wsparli operację. Wydarzenia te wpisują się w szerszy kontekst napięć politycznych wokół polityki zagranicznej i uprawnień wojennych prezydenta Stanów Zjednoczonych.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-29T01:41:10+00:00",
+      "full_text_used": true,
+      "related_sources": [],
+      "fact_review": {
+        "checked": false,
+        "numeric_warning_count": 0,
+        "name_warning_count": 0
+      },
+      "canonical_url": "https://bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+      "source_count": 1,
+      "publisher_count": 1,
+      "source_count_label": "publikacji",
+      "story_id": "s-a811790520d36d39",
+      "is_update": false,
+      "story_timeline": [],
+      "what_changed": [],
+      "link_status": "reachable"
+    },
+    {
+      "title": "Donald Trump narusza konstytucję publikacjami na Truth Social dla Wall Street",
+      "summary": "Amerykański sędzia uznał, że Donald Trump prawdopodobnie narusza konstytucję. Chodzi o udostępnianie firmom z Wall Street postów z Truth Social z informacjami rynkowymi wcześniej niż opinii publicznej.",
+      "why_it_matters": "Sprawa dotyczy nielegalnego monopolu na dostęp do poufnych informacji rządowych i rynkowych.",
+      "category": "Świat i geopolityka",
+      "topics": [
+        "Donald Trump",
+        "Truth Social",
+        "Wall Street",
+        "konstytucja USA"
+      ],
+      "editorial_score": 9.25,
+      "digest_text": "Prezydent USA Donald Trump prawdopodobnie narusza konstytucję, zezwalając firmom z Wall Street na opłacanie abonamentu w wysokości 100 tysięcy dolarów miesięcznie. Dzięki temu podmioty te otrzymują wpisy z jego platformy Truth Social zawierające informacje mogące poruszyć rynkiem szybciej niż ogół społeczeństwa. Sędzia federalny J. Paul Oetken zwrócił uwagę w swojej pisemnej decyzji na zagrożenia wynikające z tworzenia przez władzę monopolu na rozpowszechnianie publicznych informacji w jakiejkolwiek formie.",
+      "source": "World news | The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
+      "published_at": "2026-12-29T21:59:52+00:00",
+      "full_text_used": false,
+      "related_sources": [],
+      "fact_review": {
+        "checked": false,
+        "numeric_warning_count": 0,
+        "name_warning_count": 0
+      },
+      "canonical_url": "https://theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
+      "source_count": 1,
+      "publisher_count": 1,
+      "source_count_label": "publikacji",
+      "story_id": "s-203ee58bfc638c95",
+      "is_update": false,
+      "story_timeline": [],
+      "what_changed": [],
+      "link_status": "reachable"
+    },
+    {
+      "title": "Dlaczego startupy jądrowe powiększają swoje małe reaktory modułowe",
+      "summary": "Startupy z branży energetyki jądrowej powiększają projektowane małe reaktory modułowe (SMR), aby sprostać wymaganiom rynkowym. Fizyka oraz zapotrzebowanie dużych odbiorców energii skłaniają firmy do zwiększania mocy urządzeń.",
+      "why_it_matters": "Pokazuje to realne wyzwania ekonomiczne i technologiczne stojące za nową generacją energetyki jądrowej.",
+      "category": "Biznes i startupy",
+      "topics": [
+        "energetyka jądrowa",
+        "SMR",
+        "startupy",
+        "technologia"
+      ],
+      "editorial_score": 9.15,
+      "digest_text": "W branży energetycznej panuje przekonanie, że małe reaktory modułowe rozwiążą problemy ekonomiczne sektora jądrowego dzięki fabrycznej produkcji. Fizyka wytwarzania energii jądrowej faworyzuje jednak większe reaktory, co sprawia, że wiele projektów SMR z czasem urośnie. Przykładem jest startup Oklo, którego projekt Aurora wzrósł z początkowych 1,5 megawata do 75 megawatów w dokumentacji złożonej w 2025 roku, napędzany zapotrzebowaniem ze strony centrów danych. Podobne zmiany dotknęły inne firmy, takie jak Holtec, NuScale czy X-energy, które zwiększyły moc swoich reaktorów, a także łączą je w większe instalacje. Działania te wynikają z chęci obniżenia kosztów infrastruktury w przeliczeniu na megawat i uzyskania ekonomii skali, choć wciąż nie jest pewne, czy podejście to przyniesie przewagę nad konwencjonalnymi elektrowniami.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+      "published_at": "2026-12-29T16:17:00+00:00",
+      "full_text_used": true,
+      "related_sources": [],
+      "fact_review": {
+        "checked": false,
+        "numeric_warning_count": 0,
+        "name_warning_count": 0
+      },
+      "canonical_url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors",
+      "source_count": 1,
+      "publisher_count": 1,
+      "source_count_label": "publikacji",
+      "story_id": "s-85c777a9d7c88f8f",
+      "is_update": false,
+      "story_timeline": [],
+      "what_changed": [],
+      "link_status": "reachable"
+    }
+  ],
+  "more_stories": [
+    {
+      "title": "Prognozy na 2027 rok: sztuczna inteligencja tańsza w użyciu, ale droższa w budowie",
+      "summary": "Inwestorzy i założyciele firm technologicznych przewidują, że w 2027 roku inteligentne modele staną się tańsze i bardziej dostępne, podczas gdy rozbudowa infrastruktury będzie wymagać coraz większych nakładów. Firmy coraz częściej zadają sobie pytanie, czy wysokie koszty wdrażania zaawansowanych modeli sztucznej inteligencji rzeczywiście przekładają się na wymierne korzyści finansowe.",
+      "why_it_matters": "Zmiany te wymuszą konsolidację na rynku oraz zmianę strategii finansowych firm inwestujących w rozwój sztucznej inteligencji.",
+      "category": "Biznes i startupy",
+      "topics": [
+        "AI",
+        "inwestycje",
+        "infrastruktura",
+        "rynek technologiczny"
+      ],
+      "editorial_score": 9.15,
+      "digest_text": "Dostawcy infrastruktury oraz wiodące laboratoria technologiczne przeznaczają gigantyczne kwoty na przyszłe zapotrzebowanie na sztuczną inteligencję, jednak rosnąca dostępność modeli open-weight oraz wydajniejsza inferencja mogą sprawić, że sama inteligencja stanie się tania. W 2027 roku kluczowe będzie pytanie, czy firmy zajmujące się sztuczną inteligencją zdołają utrzymać rosnące wykorzystanie bez niszczenia ekonomicznych podstaw swoich inwestycji. Obserwujemy już sygnały, że paradoks Jevonsa, który napędzał cały boom na sztuczną inteligencję, zaczyna tracić na znaczeniu, ponieważ wzrost liczby zapytań i zużycia tokenów nie przekłada się na proporcjonalny wzrost przychodów. Jednocześnie budowa infrastruktury staje się droższa ze względu na wyższe ceny procesorów graficznych, ograniczenia w dostawach oraz rosnące stopy procentowe banków, które ostrożniej udzielają pożyczek. Może to oznaczać poważne kłopoty dla mniejszych dostawców usług chmurowych, którzy nie posiadają innych źródeł dochodu na sfinansowanie ogromnych wydatków kapitałowych. W obliczu takich realiów analitycy i inwestorzy wskazują na rosnący sceptycyzm przedsiębiorstw wobec kosztów wdrażania sztucznej inteligencji. Wiele firm zauważa, że zwrot z inwestycji bywa trudny do zmierzenia, a korzyści w postaci wzrostu przychodów dotyczą tylko ułamka organizacji. W rezultacie przedsiębiorstwa coraz częściej rezygnują z najdroższych modeli zamkniętych na rzecz tańszych alternatyw typu open-weight, które w zupełności wystarczają do większości zastosowań. Taka komodityzacja sztucznej inteligencji stawia pod znakiem zapytania dotychczasowy model finansowania sektora i może doprowadzić do poważnych przetasowań rynkowych. Efektywność i konkurencja między laboratoriami oznaczają tańszą inteligencję przy jednoczesnym utrzymaniu wysokich kosztów niezbędnej infrastruktury. Eksperci przewidują jednoczesną konsolidację rynku chmurowego, utrzymujące się niedobory chipów oraz spadek kosztów w przeliczeniu na jeden token. Wzrost zapotrzebowania na moc obliczeniową sprawia, że inwestorzy coraz baczniej przyglądają się firmom optymalizującym pamięć, sieć oraz dostarczanie energii, szukając oszczędności i maksymalizacji użytecznych obliczeń w przeliczeniu na każdego dolara. W miarę jak sama inteligencja staje się towarem powszechnym, przewaga konkurencyjna firm technologicznych będzie musiała opierać się na relacjach z klientami, własnych danych oraz kontroli nad sposobem wdrażania rozwiązań. Laboratoria i dostawcy oprogramowania coraz śmielej wchodzą w warstwę aplikacji oraz gotowych narzędzi dla konkretnych branż, próbując zabezpieczyć swoją pozycję na wypadek, gdyby klienci przestali chcieć dopłacać za same najsilniejsze modele.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "published_at": "2026-12-29T15:45:00+00:00",
+      "full_text_used": true,
+      "related_sources": [],
+      "fact_review": {
+        "checked": false,
+        "numeric_warning_count": 0,
+        "name_warning_count": 0
+      },
+      "canonical_url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027",
+      "source_count": 1,
+      "publisher_count": 1,
+      "source_count_label": "publikacji",
+      "story_id": "s-74533c66aa4ec120",
+      "is_update": false,
+      "story_timeline": [],
+      "what_changed": [],
+      "link_status": "reachable"
+    },
+    {
+      "title": "Co odróżnia ludzką świadomość od sztucznej inteligencji?",
+      "summary": "W nagraniu wideo autorstwa dziennikarzy gazety The Guardian poruszono zagadnienie ludzkiej świadomości oraz tego, czy sztuczna inteligencja jest w stanie ją odtworzyć. Rozmowa z pisarzem Michaelem Pollanem dotyczy tego, jak myśli i uczucia kształtują nasze subiektywne doświadczenia i dlaczego ludzki umysł wymaga ochrony w zdominowanym przez technologie świecie.",
+      "why_it_matters": "Rozmowa pozwala lepiej zrozumieć granice między biologicznym doświadczeniem a współczesnymi technologiami cyfrowymi.",
+      "category": "Nauka",
+      "topics": [
+        "świadomość",
+        "AI",
+        "filozofia umysłu",
+        "Michael Pollan"
+      ],
+      "editorial_score": 9.15,
+      "digest_text": "Zagadnienie tego, czym jest subiektywne doświadczenie i jak procesy fizyczne tworzą naszą świadomość, stanowi jedno z najtrudniejszych pytań współczesnej nauki i filozofii. Kwestie te stały się główną inspiracją dla najnowszej książki nagradzanego autora i dziennikarza Michaela Pollana, który w swojej publikacji bada granice naszej wiedzy na temat fenomenu świadomości. W rozmowie z Ianem Sample'em autor wyjaśnia, w jaki sposób myśli oraz uczucia kształtują codzienne postrzeganie rzeczywistości, czy zaawansowane systemy sztucznej inteligencji mogą czegokolwiek dowiedzieć się o ludzkim doświadczeniu oraz dlaczego we współczesnym, naszpikowanym technologią świecie nasza uwaga i umysł wymagają szczególnej obrony.",
+      "source": "Science | The Guardian",
+      "url": "https://www.theguardian.com/science/video/2026/dec/29/what-sets-human-consciousness-apart-from-ai-video",
+      "published_at": "2026-12-29T12:03:12+00:00",
+      "full_text_used": false,
+      "related_sources": [],
+      "fact_review": {
+        "checked": false,
+        "numeric_warning_count": 0,
+        "name_warning_count": 0
+      },
+      "canonical_url": "https://theguardian.com/science/video/2026/dec/29/what-sets-human-consciousness-apart-from-ai-video",
+      "source_count": 1,
+      "publisher_count": 1,
+      "source_count_label": "publikacji",
+      "story_id": "s-15de0191f1f9133f",
+      "is_update": false,
+      "story_timeline": [],
+      "what_changed": [],
+      "link_status": "reachable"
+    },
+    {
+      "title": "Szef sztucznej inteligencji w Meta ostro o ludzkich możliwościach i przyszłości pracy",
+      "summary": "Alexandr Wang w nagraniu z prywatnego spotkania stwierdził, że sztuczna inteligencja przewyższy ludzi i zastąpi ich w budowaniu biznesów. Wypowiedź wywołała kontrowersje, a Wang przeprosił za użyte słowa i wyjaśnił, że były częścią hipotetycznej debaty.",
+      "why_it_matters": "Wypowiedź szefa AI w Meta rzuca światło na kulisy dyskusji technologicznych gigantów o ryzykach i radykalnej przyszłości rynku pracy.",
+      "category": "AI i technologia",
+      "topics": [
+        "Meta",
+        "Sztuczna inteligencja",
+        "Alexandr Wang",
+        "Praca przyszłości"
+      ],
+      "editorial_score": 9.1,
+      "digest_text": "Alexandr Wang, pełniący funkcję szefa ds. sztucznej inteligencji w firmie Meta, wziął udział w prywatnym wydarzeniu dla założycieli startupów. Podczas spotkania, jak wynika z nagrania pozyskanego przez The New York Times, stwierdził, że rozwijane systemy AI w końcu przewyższą ludzkie możliwości. W ostrych słowach ocenił zdolności ludzi, dodając, że sztuczna inteligencja bez problemu poradzi sobie z budowaniem biznesów. Te wypowiedzi mocno odbiegają od oficjalnego tonu, jaki w swoich publicznych wystąpieniach i manifestach przyjmuje Mark Zuckerberg, promujący wizję wzmocnienia ludzkiej przedsiębiorczości dzięki nowym narzędziam. W obliczu kontrowersji Wang wydał oficjalne oświadczenie, w którym przeprosił za użyty język i przyznał, że jego słowa były całkowicie chybione. Wyjaśnił jednak, że fragmenty te zostały wyrwane z kontekstu i pochodziły z debaty, która miała na celu zbadanie prowokacyjnych oraz hipotetycznych scenariuszy przyszłości. Włodarz funduszu venture capital Greenoaks, Neil Mehta, potwierdził, że nagranie pochodziło z zamkniętego wydarzenia, podczas którego celowo prowokowano uczestników do omawiania niewygodnych perspektyw związanych z rozwojem technologii. W trakcie swojego wystąpienia Wang krytykował też wcześniejsze działania Meta w obszarze AI, wspomniał o powodach dołączenia do firmy po przejęciu startupu Scale AI oraz zwrócił uwagę na potencjalne zagrożenia towarzyszące postępowi, takie jak ryzyka biologiczne, załamanie społeczne czy konflikty geopolityczne. Jednocześnie podkreślił, że wierzy w możliwość mitygowania tych zagrożeń oraz w pozytywny wpływ technologii na codzienne życie.",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "published_at": "2026-12-29T17:44:41-05:00",
+      "full_text_used": true,
+      "related_sources": [],
+      "fact_review": {
+        "checked": false,
+        "numeric_warning_count": 0,
+        "name_warning_count": 0
+      },
+      "canonical_url": "https://theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "source_count": 1,
+      "publisher_count": 1,
+      "source_count_label": "publikacji",
+      "story_id": "s-24f263f28eafc622",
+      "is_update": false,
+      "story_timeline": [],
+      "what_changed": [],
+      "link_status": "unverified"
+    },
+    {
+      "title": "Premier: Polska jest w pełni przygotowana na amerykańską bazę wojskową",
+      "summary": "Polska jest gotowa w stu procentach na przyjęcie amerykańskiej bazy, która mogłaby powstać praktycznie natychmiast. Takie deklaracje padły w kontekście działań na rzecz wzmocnienia bezpieczeństwa kraju.",
+      "why_it_matters": "Słowa premiera określają gotowość kraju do strategicznych inwestycji obronnych we współpracy z USA.",
+      "category": "Polska",
+      "topics": [
+        "Polska",
+        "USA",
+        "Bezpieczeństwo",
+        "Baza wojskowa"
+      ],
+      "editorial_score": 9.1,
+      "digest_text": "Polska znajduje się w stanie pełnej gotowości w zakresie potencjalnego utworzenia amerykańskiej bazy wojskowej na swoim terytorium. Z przekazanych informacji wynika, że krajowe przygotowania osiągnęły stuprocentowy poziom, a sama instalacja mogłaby zacząć funkcjonować w bardzo krótkim czasie, wręcz z dnia na dzień. Kwestia ta wpisuje się w szersze wysiłki dotyczące zapewnienia stabilności oraz zacieśniania relacji sojuszniczych w obszarze obronności ze Stanami Zjednoczonymi. Informacje te zostały przekazane przez Polską Agencję Prasową w oparciu o wypowiedź szefa polskiego rządu.",
+      "source": "Polska Agencja Prasowa SA",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNejJZclBmWmYxWU16dUNrWWlCNFNHZGVJa0FSX3pweU9ITmRydE9ZQkFGai03a0JfUUk3cDBiaVlEaW1na0p0dHBSNUs5WmdnZXZQWjJXYkVLbm1FNnVrR2lhMV9Rb0N6WUpYal8zYW03d2dLcFphQjNMQXdwOHlwbThpdzdVUVpMU2pPWU1PdHI0MFlxeV9USjQ1cGRuUXdZRXN3S3JFbVVTc2NBSy04LXM2QllUMEU?oc=5",
+      "published_at": "2026-12-29T12:07:00+00:00",
+      "full_text_used": false,
+      "related_sources": [],
+      "fact_review": {
+        "checked": false,
+        "numeric_warning_count": 0,
+        "name_warning_count": 0
+      },
+      "canonical_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNejJZclBmWmYxWU16dUNrWWlCNFNHZGVJa0FSX3pweU9ITmRydE9ZQkFGai03a0JfUUk3cDBiaVlEaW1na0p0dHBSNUs5WmdnZXZQWjJXYkVLbm1FNnVrR2lhMV9Rb0N6WUpYal8zYW03d2dLcFphQjNMQXdwOHlwbThpdzdVUVpMU2pPWU1PdHI0MFlxeV9USjQ1cGRuUXdZRXN3S3JFbVVTc2NBSy04LXM2QllUMEU?oc=5",
+      "source_count": 1,
+      "publisher_count": 0,
+      "source_count_label": "publikacji",
+      "story_id": "s-6a3c1d6233582e3b",
+      "is_update": false,
+      "story_timeline": [],
+      "what_changed": [],
+      "link_status": "reachable"
+    },
+    {
+      "title": "Reprezentacja Polski w piłce nożnej zmierzy się towarzysko z Brazylią",
+      "summary": "Piłkarska reprezentacja Polski rozegra mecz towarzyski przeciwko reprezentacji Brazylii. Znany jest już termin tego spotkania.",
+      "why_it_matters": "To prestiżowy sprawdzian dla polskiej kadry narodowej w rywalizacji z jednym z najbardziej utytułowanych zespołów na świecie.",
+      "category": "Piłka nożna",
+      "topics": [
+        "Reprezentacja Polski w piłce nożnej",
+        "Brazylia",
+        "mecz towarzyski"
+      ],
+      "editorial_score": 9.1,
+      "digest_text": "Reprezentacja Polski w piłce nożnej ma zaplanowane towarzyskie spotkanie z kadrą Brazylii. Ustalono już termin tego meczu, co stanowi istotną informację dla kibiców oraz sztabu szkoleniowego polskiej drużyny. Rywalizacja z tak utytułowanym przeciwnikiem będzie ważnym wydarzeniem sportowym.",
+      "source": "Polska Agencja Prasowa SA",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPU0J0ZXdWVGpZNkxBTm9HMEZFWkxzQ2hGaG5DLWllc3hjVnBzajYzMVNZb1RBSUQyWmZlWXc5U1MydEg2RjVETktkQzJjYThWaXM3R2FrVGlSdmtYa1FHX3A3RlE1a1lFUU0xT1RSNVlQUmlzMWZlellaMWJKZXBCN0xPSXFGTHVJaXQ1c2dfdmEybmVLYk9OTHZPTmNQbnFrb1BV?oc=5",
+      "published_at": "2026-12-29T16:26:00+00:00",
+      "full_text_used": false,
+      "related_sources": [],
+      "fact_review": {
+        "checked": false,
+        "numeric_warning_count": 0,
+        "name_warning_count": 0
+      },
+      "canonical_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPU0J0ZXdWVGpZNkxBTm9HMEZFWkxzQ2hGaG5DLWllc3hjVnBzajYzMVNZb1RBSUQyWmZlWXc5U1MydEg2RjVETktkQzJjYThWaXM3R2FrVGlSdmtYa1FHX3A3RlE1a1lFUU0xT1RSNVlQUmlzMWZlellaMWJKZXBCN0xPSXFGTHVJaXQ1c2dfdmEybmVLYk9OTHZPTmNQbnFrb1BV?oc=5",
+      "source_count": 1,
+      "publisher_count": 0,
+      "source_count_label": "publikacji",
+      "story_id": "s-a9d035cd7a2925cc",
+      "is_update": false,
+      "story_timeline": [],
+      "what_changed": [],
+      "link_status": "reachable"
+    },
+    {
+      "title": "Australijski pisarz oskarżony o masowe wykorzystanie sztucznej inteligencji",
+      "summary": "Kailum Graves, który w 2026 roku zdobył liczne nagrody literackie za swój debiut, został oskarżony o użycie generatywnej sztucznej inteligencji. Pisarz odpiera zarzuty, jednak organizatorzy konkursów wyrażają poważne obawy.",
+      "why_it_matters": "Sprawa stawia pod znakiem zapytania uczciwość w konkursach literackich oraz budzi kontrowersje wokół wykorzystania sztucznej inteligencji w twórczości artystycznej.",
+      "category": "Kultura",
+      "topics": [
+        "literatura",
+        "sztuczna inteligencja",
+        "Australia",
+        "nagrody literackie"
+      ],
+      "editorial_score": 9.1,
+      "digest_text": "Australijski pisarz i artysta z Brisbane, Kailum Graves, który w 2026 roku zdobył co najmniej osiem nagród literackich, został oskarżony o masowe korzystanie ze sztucznej inteligencji przy tworzeniu prozy i poezji. Zgodnie z jego obszernym CV, przed 2026 rokiem nie opublikował żadnego dzieła literackiego, co obecnie budzi duże kontrowersje w środowisku. Wśród wyróżnień, które zdobył, znalazła się nagroda w wysokości 15 000 dolarów oraz konkurs organizowany przez krewnych Jane Austen. Choć sam autor zdecydowanie odrzuca oskarżenia o stosowanie generatorów tekstów, niektórzy organizatorzy przyznanych mu nagród oficjalnie przyznali, że mają w tej sprawie poważne wątpliwości.",
+      "source": "World news | The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+      "published_at": "2026-12-29T22:09:49+00:00",
+      "full_text_used": false,
+      "related_sources": [],
+      "fact_review": {
+        "checked": false,
+        "numeric_warning_count": 0,
+        "name_warning_count": 0
+      },
+      "canonical_url": "https://theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+      "source_count": 1,
+      "publisher_count": 1,
+      "source_count_label": "publikacji",
+      "story_id": "s-b9ea2edf013efd79",
+      "is_update": false,
+      "story_timeline": [],
+      "what_changed": [],
+      "link_status": "reachable"
+    },
+    {
+      "title": "Barwna struktura obłoku Orion A na nowych zdjęciach",
+      "summary": "Obłok gazu i pyłu Orion A został zaprezentowany na nowym zdjęciu opublikowanym w grudniu 2026 roku. Obraz łączy dane z teleskopów rentgenowskich oraz Kosmicznego Teleskopu Jamesa Webba.",
+      "why_it_matters": "Obraz ukazuje procesy narodzin gwiazd oraz strukturę materii międzygwiazdowej.",
+      "category": "Kosmos",
+      "topics": [
+        "NASA",
+        "Chandra",
+        "astronomia",
+        "mgławica Orion"
+      ],
+      "editorial_score": 9.0,
+      "digest_text": "Obłok Orion A, będący wielką chmurą gazu i pyłu międzygwiazdowego, został zaprezentowany w nowym materiale opublikowanym 16 grudnia 2026 roku. Tego typu obłoki stanowią idealne lokalizacje do narodzin nowych gwiazd. Obraz powstał dzięki połączeniu obserwacji z różnych instrumentów naukowych, co pozwoliło ukazać złożoną strukturę tego obszaru. Promieniowanie rentgenowskie zarejestrowane przez Obserwatorium Rentgenowskie Chandra oraz satelitę XMM-Newton Europejskiej Agencji Kosmicznej ujawnia młode gwiazdy emitujące silne wiatry i rozbłyski promieniowania X w stronę kompleksu chmur. Z kolei Kosmiczny Teleskop Jamesa Webba ukazuje spektakularną strukturę samego gazu, który służy jako surowiec dla przyszłych generacji gwiazd. Całość obrazu dopełniają dane przetworzone przez naukowców z NASA, ESA i CSA.",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+      "published_at": "2026-12-29T15:23:02+00:00",
+      "full_text_used": true,
+      "related_sources": [],
+      "fact_review": {
+        "checked": false,
+        "numeric_warning_count": 0,
+        "name_warning_count": 0
+      },
+      "canonical_url": "https://nasa.gov/image-article/dramatic-colorful-scene-in-orion-a",
+      "source_count": 1,
+      "publisher_count": 1,
+      "source_count_label": "publikacji",
+      "story_id": "s-39ba563d43a8bd0b",
+      "is_update": false,
+      "story_timeline": [],
+      "what_changed": [],
+      "link_status": "reachable"
+    },
+    {
+      "title": "Kontrowersyjne wypowiedzi dyrektora generalnego Kering",
+      "summary": "Dyrektor generalny grupy Kering wywołał kontrowersje po tym, jak w wyciekłym materiale wideo porównał najważniejszych klientów do krów do dojenia. Słowa te wpłynęły na spadek akcji spółki będącej właścicielem marki Gucci.",
+      "why_it_matters": "Wypowiedź szefa luksusowego konglomeratu uderzyła w wizerunek marki i wywołała reakcję inwestorów.",
+      "category": "Biznes i startupy",
+      "topics": [
+        "Kering",
+        "Gucci",
+        "luksus",
+        "biznes"
+      ],
+      "editorial_score": 8.9,
+      "digest_text": "Dyrektor generalny koncernu Kering znalazł się w centrum uwagi mediów po opublikowaniu nagrania z wydarzenia Gucci, które wyciekło do sieci. Według doniesień prasowych szef właściciela marki Gucci określił w nim najważniejszych klientów mianem krów, które należy doić, a także stwierdził, że topowi klienci muszą cierpieć na pewnego rodzaju dolegliwość. Sprawa odbiła się szerokim echem w mediach branżowych i ogólnoinformacyjnych, a notowania akcji Kering zareagowały spadkiem, gdy spółka zaczęła mierzyć się z kryzysem wizerunkowym po kontrowersyjnych słowach.",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMzFYT2hRVzZLa18xZWZkX0MxSGI5NHpLc1ZlQmd6R1RvbXV3NWZuZDIybzZHTV9VeVFtcy0yUzlqSUVSSzZsOV94bzhabzVZbXJ4SU5aUkhqM0JZZFM0WC1KbWpjcVZKU1l6bXdWQzhta01LLW9ITjVqOGxRMDkxdUE3Q1V0YnBmTndDVEROYWV6Z1ZQdk1ZUFhaemlzNV9ieHJDa2UtZzZ5OEZQMTUzM2xKY3lYZW9TcERhN0hiNm84RUVuR2ZLSjE1NA?oc=5",
+      "published_at": "2026-12-29T21:28:49+00:00",
+      "full_text_used": false,
+      "related_sources": [],
+      "fact_review": {
+        "checked": false,
+        "numeric_warning_count": 0,
+        "name_warning_count": 0
+      },
+      "canonical_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMzFYT2hRVzZLa18xZWZkX0MxSGI5NHpLc1ZlQmd6R1RvbXV3NWZuZDIybzZHTV9VeVFtcy0yUzlqSUVSSzZsOV94bzhabzVZbXJ4SU5aUkhqM0JZZFM0WC1KbWpjcVZKU1l6bXdWQzhta01LLW9ITjVqOGxRMDkxdUE3Q1V0YnBmTndDVEROYWV6Z1ZQdk1ZUFhaemlzNV9ieHJDa2UtZzZ5OEZQMTUzM2xKY3lYZW9TcERhN0hiNm84RUVuR2ZLSjE1NA?oc=5",
+      "source_count": 1,
+      "publisher_count": 0,
+      "source_count_label": "publikacji",
+      "story_id": "s-60c4c781e15945e1",
+      "is_update": false,
+      "story_timeline": [],
+      "what_changed": [],
+      "link_status": "reachable"
+    },
+    {
+      "title": "PARP poszukuje najlepszych wdrożeń sztucznej inteligencji w firmach",
+      "summary": "Polska Agencja Rozwoju Przedsiębiorczości zwraca uwagę na rosnącą skuteczność rozwiązań AI szytych na miarę. Instytucja poszukuje najbardziej udanych wdrożeń takich technologii w polskim biznesie.",
+      "why_it_matters": "Pokazuje, jak dedykowane systemy sztucznej inteligencji realnie wspierają rozwój krajowych przedsiębiorstw.",
+      "category": "Biznes i startupy",
+      "topics": [
+        "PARP",
+        "AI",
+        "biznes",
+        "nowe technologie"
+      ],
+      "editorial_score": 8.9,
+      "digest_text": "Polska Agencja Rozwoju Przedsiębiorczości informuje, że sztuczna inteligencja przygotowywana na specjalne zamówienie coraz częściej spełnia oczekiwania przedsiębiorstw. W związku z tym organizacja poszukuje na rynku najlepszych i najbardziej efektywnych wdrożeń tego typu rozwiązań. Inicjatywa ma na celu wyróżnienie firm, które skutecznie zintegrowały dedykowane systemy sztucznej inteligencji w swoich strukturach, co przekłada się na ich rozwój i konkurencyjność na rynku.",
+      "source": "PARP",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRlZDOFRBNmR4dEFKbXlUbjJKQzZMZkU2Y2thNVpqMzhfZVlkYWNWeHM3VjNLajNzVnk4bWhVX1d3b29Ya1Q5YzFhQkR1UmR2d0Rfei1FUHNHMTV5UmJETUdWcHVOeW1nTFhWZWdqX005WFgwR3RjdGFNUlRwMW9NenBhQnYyZWhLQ3RFRFZ1OHl1YlZRbjEwTE9lU1lLOS11amdXcFIyQjdDd0xxeGp6ajByVjRtaGc2UEpEdmNlSHVadVVvbUZad0xZdEx5V2ZpVW01bg?oc=5",
+      "published_at": "2026-12-29T13:51:52+00:00",
+      "full_text_used": false,
+      "related_sources": [],
+      "fact_review": {
+        "checked": false,
+        "numeric_warning_count": 0,
+        "name_warning_count": 0
+      },
+      "canonical_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRlZDOFRBNmR4dEFKbXlUbjJKQzZMZkU2Y2thNVpqMzhfZVlkYWNWeHM3VjNLajNzVnk4bWhVX1d3b29Ya1Q5YzFhQkR1UmR2d0Rfei1FUHNHMTV5UmJETUdWcHVOeW1nTFhWZWdqX005WFgwR3RjdGFNUlRwMW9NenBhQnYyZWhLQ3RFRFZ1OHl1YlZRbjEwTE9lU1lLOS11amdXcFIyQjdDd0xxeGp6ajByVjRtaGc2UEpEdmNlSHVadVVvbUZad0xZdEx5V2ZpVW01bg?oc=5",
+      "source_count": 1,
+      "publisher_count": 0,
+      "source_count_label": "publikacji",
+      "story_id": "s-d16182be08319f7c",
+      "is_update": false,
+      "story_timeline": [],
+      "what_changed": [],
+      "link_status": "unverified"
+    },
+    {
+      "title": "Liczba przypadków odry w USA zbliża się do 10 tysięcy",
+      "summary": "W Stanach Zjednoczonych gwałtownie rośnie liczba zachorowań na odrę, zbliżając się do granicy 10 tysięcy przypadków. Sytuacja wywołuje niepokój urzędników służby zdrowia oraz obawy dotyczące skuteczności nowych planów zapobiegawczych.",
+      "why_it_matters": "To poważny kryzys zdrowia publicznego w USA, w którym odnotowano już dziesiątki zgonów powiązanych z tą wysoce zakaźną chorobą.",
+      "category": "Zdrowie",
+      "topics": [
+        "zdrowie publiczne",
+        "odra",
+        "USA",
+        "szczepienia"
+      ],
+      "editorial_score": 8.8,
+      "digest_text": "Stany Zjednoczone mierzą się z gwałtownym wzrostem zachorowań na odrę, a ogólna liczba przypadków zbliża się do 10 tysięcy. Szczególnie trudna sytuacja panuje w Karolinach, gdzie wirus rozprzestrzenia się bardzo szybko ze względu na swoją wysoką zakaźność. Centrum Kontroli i Zapobiegania Chorobom przygotowało nowy plan zatrzymania epidemii, jednak pojawiają się obawy, że działania te mogą napotkać trudności i zostać podważone. W 2026 roku odnotowano już kilkadziesiąt zgonów powiązanych z tą chorobą w kraju, co mobilizuje służby medyczne do pilnych działań.",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVEc3LWNHa1kwcmFBUXpvaHdqaXU5SURRb0x6Sk1VOTBaSEw2Qm1mRDVCMTNHOWxuTUZsNndyY3pZX0dPVlNfd0dtako2OTUwRkdFVVh4NERSWUpfSzYza09mWkYwcnF5akctVFZGMEM2M3AyOHBNT3h0WHBXYlVGZ0ppZ1NfT0JMRDkwWDF2OWMtcUhFcmpBZ1RVZw?oc=5",
+      "published_at": "2026-12-29T22:16:00+00:00",
+      "full_text_used": false,
+      "related_sources": [],
+      "fact_review": {
+        "checked": false,
+        "numeric_warning_count": 0,
+        "name_warning_count": 0
+      },
+      "canonical_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVEc3LWNHa1kwcmFBUXpvaHdqaXU5SURRb0x6Sk1VOTBaSEw2Qm1mRDVCMTNHOWxuTUZsNndyY3pZX0dPVlNfd0dtako2OTUwRkdFVVh4NERSWUpfSzYza09mWkYwcnF5akctVFZGMEM2M3AyOHBNT3h0WHBXYlVGZ0ppZ1NfT0JMRDkwWDF2OWMtcUhFcmpBZ1RVZw?oc=5",
+      "source_count": 1,
+      "publisher_count": 0,
+      "source_count_label": "publikacji",
+      "story_id": "s-85e439b565bac204",
+      "is_update": false,
+      "story_timeline": [],
+      "what_changed": [],
+      "link_status": "reachable"
+    }
+  ],
+  "stats": {
+    "candidates": 117,
+    "ranked": 32,
+    "published": 20
+  }
+}
